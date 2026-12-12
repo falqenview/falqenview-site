@@ -8,7 +8,7 @@
 <meta name="description" content="Learn to pray step by step, then keep it for reference. Prayer times, Qibla compass, guided prayers, wudu, the full Qur'an, reading Arabic, tajwīd, adhkar, du'ās, the 99 Names, 1,200+ hadith, Prophets, Seerah, madhhab differences, fasting, purification, Zakat and ingredients, every claim carrying its source. Home screen widgets, works offline. No ads. No accounts. No cost.">
 <meta name="keywords" content="prayer guide, learn salah, how to pray, wudu steps, Qibla compass, prayer times, mosque finder, full Quran app, Quran recitation, Quran translation, learn to read Arabic, Arabic alphabet, tajweed basics, du'a, adhkar, morning and evening adhkar, 99 Names, 1,200+ hadith, 42 Hadith Nawawi, prophets stories, seerah timeline, women in Islam, madhhab differences, fasting guide, purification guide, halal haram ingredients, E number checker, zakat calculator, islamic reference app, new Muslim, beginner prayer app, free Islamic app, salah for beginners, English Arabic Bengali Turkish Urdu prayer app, Quba">
 <meta name="author" content="FalqenView">
-<meta name="theme-color" content="#1a4d3a">
+<meta name="theme-color" content="#031222">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://falqenview.com/quba/">
 
@@ -92,24 +92,42 @@ window.addEventListener('error', function(e) {
 <link rel="preload" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=optional" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=optional" rel="stylesheet"></noscript>
 
+<link rel="preload" href="/assets/fonts/quba/el-messiri-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/quba/alegreya-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fvmain.css">
 
 <style>
+/* Quba type and colour, taken from the app itself (dark theme, Dec 2026):
+   El Messiri for headings, Alegreya Sans for text, navy with gold. */
+@font-face{font-family:"El Messiri";src:url("/assets/fonts/quba/el-messiri-variable-latin.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"El Messiri";src:url("/assets/fonts/quba/el-messiri-variable-latin-ext.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:"Alegreya Sans";src:url("/assets/fonts/quba/alegreya-sans-400-latin.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Alegreya Sans";src:url("/assets/fonts/quba/alegreya-sans-400-latin-ext.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:"Alegreya Sans";src:url("/assets/fonts/quba/alegreya-sans-500-latin.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Alegreya Sans";src:url("/assets/fonts/quba/alegreya-sans-700-latin.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 :root {
-  --bg:#141820; --bg-deep:#0e1118; --surface:#1c2230; --surface2:#232b3e;
-  --border:rgba(255,255,255,0.07); --border-2:rgba(255,255,255,0.12);
+  --bg:#031222; --bg-deep:#010a17; --surface:#0a2036; --surface2:#142537;
+  --border:rgba(235,189,87,0.14); --border-2:rgba(235,189,87,0.22);
   --blue:#1A73E8; --blue-2:#1557b0; --blue-dim:rgba(26,115,232,0.12);
   --cyan:#38bdf8; --green:#22c55e; --green-2:#4ade80; --red:#ef4444; --amber:#f59e0b;
-  --talon:#10b981; --talon-2:#34d399; --gold:#f59e0b;
-  /* Qibla green identity */
-  --q-deep:#1a4d3a; --q-mid:#52b788; --q-light:#7fd6a4;
-  --q-dim:rgba(82,183,136,0.12); --q-bg:#10241b; --q-gold:#c9a227;
-  --text:#e8ecf4; --text-dim:rgba(232,236,244,0.80); --muted:#7a8499; --nav-h:64px;
+  --talon:#10b981; --talon-2:#34d399; --gold:#ebbd57;
+  --q-deep:#0a2036; --q-mid:#ebbd57; --q-light:#f8ca65;
+  --q-dim:rgba(235,189,87,0.12); --q-bg:#031222; --q-gold:#ebbd57; --q-teal:#138282;
+  --text:#f1e3c7; --text-dim:rgba(241,227,199,0.82); --muted:#a8997c; --nav-h:64px;
   --font-display:'Montserrat',sans-serif; --font-body:'Lexend',sans-serif; --font-mono:'JetBrains Mono',ui-monospace,monospace;
+  --q-display:'El Messiri','Montserrat',ui-sans-serif,system-ui,sans-serif;
+  --q-text:'Alegreya Sans','Lexend',ui-sans-serif,system-ui,sans-serif;
+}
+/* The shared FalqenView nav, mobile menu and footer keep the site's own palette and type. */
+body > nav, body > .mobile-menu, body > footer {
+  --bg:#141820; --bg-deep:#0e1118; --surface:#1c2230; --surface2:#232b3e;
+  --border:rgba(255,255,255,0.07); --border-2:rgba(255,255,255,0.12); --gold:#f59e0b;
+  --text:#e8ecf4; --text-dim:rgba(232,236,244,0.78); --muted:#7a8499;
+  font-family:var(--font-body);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 html{scroll-behavior:smooth;}
-body{font-family:var(--font-body);background:var(--bg);color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+body{font-family:var(--q-text);background:var(--bg);color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
 body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:0;opacity:0.5;}
 section{position:relative;z-index:1;}
 a{color:inherit;}
@@ -118,31 +136,20 @@ a{color:inherit;}
 
 /* HERO */
 .q-hero{position:relative;overflow:hidden;padding:calc(var(--nav-h) + 104px) 24px 96px;text-align:center;}
-.q-hero-glow{position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse 70% 60% at 50% -5%,rgba(82,183,136,0.22) 0%,transparent 62%),radial-gradient(ellipse 55% 45% at 50% 30%,rgba(201,162,39,0.06) 0%,transparent 55%),radial-gradient(ellipse 40% 40% at 85% 88%,rgba(26,77,58,0.5) 0%,transparent 60%);}
+.q-hero-glow{position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse 70% 60% at 50% -5%,rgba(235,189,87,0.22) 0%,transparent 62%),radial-gradient(ellipse 55% 45% at 50% 30%,rgba(235,189,87,0.06) 0%,transparent 55%),radial-gradient(ellipse 40% 40% at 85% 88%,rgba(10,32,54,0.5) 0%,transparent 60%);}
 /* arabesque geometric pattern backdrop */
-.q-hero-pattern{position:absolute;inset:0;z-index:0;opacity:0.06;background-image:url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2352b788' stroke-width='1'%3E%3Cpath d='M60 0 L75 45 L120 60 L75 75 L60 120 L45 75 L0 60 L45 45 Z'/%3E%3Crect x='30' y='30' width='60' height='60' transform='rotate(45 60 60)'/%3E%3Ccircle cx='60' cy='60' r='30'/%3E%3C/g%3E%3C/svg%3E");background-size:118px 118px;mask-image:radial-gradient(ellipse 80% 80% at 50% 35%,black 25%,transparent 80%);-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 35%,black 25%,transparent 80%);}
+.q-hero-pattern{position:absolute;inset:0;z-index:0;opacity:0.06;background-image:url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ebbd57' stroke-width='1'%3E%3Cpath d='M60 0 L75 45 L120 60 L75 75 L60 120 L45 75 L0 60 L45 45 Z'/%3E%3Crect x='30' y='30' width='60' height='60' transform='rotate(45 60 60)'/%3E%3Ccircle cx='60' cy='60' r='30'/%3E%3C/g%3E%3C/svg%3E");background-size:118px 118px;mask-image:radial-gradient(ellipse 80% 80% at 50% 35%,black 25%,transparent 80%);-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 35%,black 25%,transparent 80%);}
 .q-hero-inner{position:relative;z-index:1;max-width:680px;margin:0 auto;}
 .q-crest{width:96px;height:96px;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;position:relative;}
-.q-crest::before{content:'';position:absolute;inset:-30px;z-index:0;background:radial-gradient(circle,rgba(201,162,39,0.24) 0%,rgba(82,183,136,0.10) 45%,transparent 72%);filter:blur(6px);pointer-events:none;}
-.q-crest svg{width:96px;height:96px;filter:drop-shadow(0 0 18px rgba(82,183,136,0.45));position:relative;z-index:1;}
+.q-crest::before{content:'';position:absolute;inset:-30px;z-index:0;background:radial-gradient(circle,rgba(235,189,87,0.24) 0%,rgba(235,189,87,0.10) 45%,transparent 72%);filter:blur(6px);pointer-events:none;}
+.q-crest svg{width:96px;height:96px;filter:drop-shadow(0 0 18px rgba(235,189,87,0.45));position:relative;z-index:1;}
 .q-crest img{position:relative;z-index:1;filter:drop-shadow(0 0 8px rgba(230,185,80,0.4)) drop-shadow(0 0 22px rgba(200,155,50,0.2));}
-.q-eyebrow-wrap{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:14px;}
-.q-eyebrow{
-  display:inline-block;
-  font-family:var(--font-display);font-size:1.55rem;font-weight:800;
-  letter-spacing:0.22em;text-transform:uppercase;
-  background:linear-gradient(135deg,var(--q-light) 0%,var(--q-gold) 55%,var(--q-mid) 100%);
-  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
-  background-clip:text;
-}
-.q-star-seal{display:inline-flex;width:16px;height:16px;color:var(--q-gold);opacity:0.9;flex-shrink:0;}
-.q-star-seal svg{width:100%;height:100%;}
-.q-hairline-gold{width:60px;height:1px;background:linear-gradient(90deg,transparent,var(--q-gold),transparent);margin:12px auto 24px;opacity:0.6;}
+.q-wordmark{font-family:var(--q-display);font-weight:700;font-size:1.9rem;line-height:1;color:var(--q-light);margin:0 0 22px;}
 /* language selector */
 .q-lang{display:flex;justify-content:center;gap:8px;margin:0 auto 22px;}
-.q-lang-btn{font-family:var(--font-body);font-size:0.82rem;font-weight:500;color:var(--text-dim);background:rgba(82,183,136,0.08);border:1px solid rgba(82,183,136,0.28);border-radius:100px;padding:6px 16px;cursor:pointer;transition:color .18s,background .18s,border-color .18s,transform .15s;display:inline-flex;align-items:center;gap:0;}
-.q-lang-btn:hover{color:var(--text);border-color:rgba(82,183,136,0.5);transform:translateY(-1px);}
-.q-lang-btn.active{color:#08130d;background:var(--q-mid);border-color:var(--q-mid);font-weight:600;}
+.q-lang-btn{font-family:var(--q-text);font-size:0.82rem;font-weight:500;color:var(--text-dim);background:rgba(235,189,87,0.08);border:1px solid rgba(235,189,87,0.28);border-radius:100px;padding:6px 16px;cursor:pointer;transition:color .18s,background .18s,border-color .18s,transform .15s;display:inline-flex;align-items:center;gap:0;}
+.q-lang-btn:hover{color:var(--text);border-color:rgba(235,189,87,0.5);transform:translateY(-1px);}
+.q-lang-btn.active{color:#031222;background:var(--q-mid);border-color:var(--q-mid);font-weight:600;}
 .q-lang-btn .q-audio-icon{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin-left:7px;border-radius:6px;cursor:pointer;flex-shrink:0;opacity:0.65;transition:opacity .18s,background .18s,transform .12s;}
 [dir="rtl"] .q-lang-btn .q-audio-icon{margin-left:0;margin-right:7px;}
 .q-lang-btn .q-audio-icon:hover{opacity:1;background:rgba(255,255,255,0.1);transform:scale(1.08);}
@@ -157,14 +164,14 @@ a{color:inherit;}
 [dir="rtl"]{text-align:right;}
 [dir="rtl"] .q-block h3{flex-direction:row-reverse;}
 .q-hero[dir="rtl"] .tagline,.q-hero[dir="rtl"] h1{direction:rtl;}
-.q-hero h1{font-family:var(--font-display);font-weight:800;font-size:clamp(2.3rem,5vw,3.4rem);letter-spacing:-0.03em;line-height:1.08;}
-.q-hero h1 em{font-style:normal;color:var(--q-light);}
-.q-hero .tagline{margin-top:20px;font-size:clamp(1.08rem,1.9vw,1.28rem);font-weight:300;color:var(--text-dim);line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;}
+.q-hero h1{font-family:var(--q-display);font-weight:700;font-size:clamp(2.4rem,5.4vw,3.6rem);letter-spacing:-0.01em;line-height:1.15;}
+.q-hero h1 em{font-style:normal;color:inherit;}
+.q-hero .tagline{margin-top:20px;font-size:clamp(1.08rem,1.9vw,1.28rem);font-weight:400;color:var(--text-dim);line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;}
 .q-hero .arabic{margin-top:22px;font-size:1.1rem;color:var(--q-mid);opacity:0.85;direction:rtl;font-weight:400;}
 
 /* FREE BANNER */
 .q-free{position:relative;z-index:1;max-width:680px;margin:-40px auto 0;padding:0 24px;}
-.q-free-inner{position:relative;overflow:hidden;background:linear-gradient(150deg,rgba(26,77,58,0.55),rgba(16,36,27,0.6));border:1px solid rgba(82,183,136,0.32);border-radius:18px;padding:30px 34px;text-align:center;}
+.q-free-inner{position:relative;overflow:hidden;background:linear-gradient(150deg,rgba(10,32,54,0.55),rgba(3,18,34,0.6));border:1px solid rgba(235,189,87,0.32);border-radius:18px;padding:30px 34px;text-align:center;}
 .q-free-bg{position:absolute;left:-10px;top:50%;transform:translateY(-50%);width:185px;height:185px;z-index:0;color:var(--q-mid);opacity:0.13;pointer-events:none;
   -webkit-mask-image:radial-gradient(ellipse 130% 130% at 12% 50%,#000 34%,transparent 80%);
           mask-image:radial-gradient(ellipse 130% 130% at 12% 50%,#000 34%,transparent 80%);}
@@ -174,17 +181,17 @@ a{color:inherit;}
   -webkit-mask-image:radial-gradient(ellipse 130% 130% at 100% 50%,#000 30%,transparent 78%);
           mask-image:radial-gradient(ellipse 130% 130% at 100% 50%,#000 30%,transparent 78%);}
 @media(max-width:560px){.q-free-bg{width:150px;height:150px;left:-34px;opacity:0.1;}}
-.q-free-inner h2{font-family:var(--font-display);font-weight:800;font-size:1.5rem;color:var(--q-light);letter-spacing:-0.01em;}
-.q-free-inner p{margin-top:12px;color:var(--text-dim);font-weight:300;line-height:1.7;font-size:1.0rem;}
+.q-free-inner h2{font-family:var(--q-display);font-weight:800;font-size:1.5rem;color:var(--q-light);letter-spacing:-0.01em;}
+.q-free-inner p{margin-top:12px;color:var(--text-dim);font-weight:400;line-height:1.7;font-size:1.0rem;}
 .q-free-inner p em{font-style:italic;color:var(--q-light);}
 
 /* CONTENT BLOCKS */
 .q-block{padding:56px 0 0;}
-.q-block h3{font-family:var(--font-display);font-weight:700;font-size:1.5rem;letter-spacing:-0.02em;margin-bottom:18px;display:flex;align-items:center;gap:14px;}
-.q-block h3::before{content:'';width:15px;height:15px;flex-shrink:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Cpath fill='%23c9a227' d='M40 4 L50 30 L76 40 L50 50 L40 76 L30 50 L4 40 L30 30 Z'/%3E%3C/svg%3E");background-size:contain;background-repeat:no-repeat;background-position:center;}
-.q-block p{color:var(--text-dim);font-weight:300;font-size:1.06rem;line-height:1.75;margin-bottom:16px;}
+.q-block h3{font-family:var(--q-display);font-weight:700;font-size:1.5rem;letter-spacing:-0.02em;margin-bottom:18px;display:flex;align-items:center;gap:14px;}
+.q-block h3::before{content:'';width:15px;height:15px;flex-shrink:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Cpath fill='%23ebbd57' d='M40 4 L50 30 L76 40 L50 50 L40 76 L30 50 L4 40 L30 30 Z'/%3E%3C/svg%3E");background-size:contain;background-repeat:no-repeat;background-position:center;}
+.q-block p{color:var(--text-dim);font-weight:400;font-size:1.06rem;line-height:1.75;margin-bottom:16px;}
 .q-block p strong{color:var(--text);font-weight:600;}
-.q-block p a{color:var(--q-light);text-decoration:none;border-bottom:1px solid rgba(82,183,136,0.4);}
+.q-block p a{color:var(--q-light);text-decoration:none;border-bottom:1px solid rgba(235,189,87,0.4);}
 .q-block p a:hover{border-color:var(--q-light);}
 
 /* WHAT'S INSIDE LIST */
@@ -193,27 +200,24 @@ a{color:inherit;}
 .q-inside li:last-child{border-bottom:none;}
 .q-inside .ic{flex-shrink:0;width:38px;height:38px;border-radius:10px;background:var(--q-dim);display:flex;align-items:center;justify-content:center;}
 .q-inside .ic svg{width:20px;height:20px;color:var(--q-mid);}
-.q-inside .tx{font-size:1.0rem;color:var(--text-dim);font-weight:300;line-height:1.5;padding-top:7px;}
+.q-inside .tx{font-size:1.0rem;color:var(--text-dim);font-weight:400;line-height:1.5;padding-top:7px;}
 .q-inside .tx strong{color:var(--text);font-weight:600;}
 
 /* MAKER NOTE */
-.q-note{margin-top:56px;background:linear-gradient(160deg,rgba(26,77,58,0.22),rgba(20,24,32,0.3));border:1px solid rgba(82,183,136,0.22);border-radius:18px;padding:38px 36px;position:relative;overflow:hidden;}
-.q-note::before{content:'';position:absolute;top:0;right:0;width:160px;height:160px;background-image:url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2352b788' stroke-opacity='0.16' stroke-width='1'%3E%3Cpath d='M40 4 L50 30 L76 40 L50 50 L40 76 L30 50 L4 40 L30 30 Z'/%3E%3C/g%3E%3C/svg%3E");background-size:80px 80px;opacity:0.7;pointer-events:none;}
-.q-note h3{font-family:var(--font-display);font-weight:700;font-size:1.3rem;margin-bottom:16px;color:var(--q-light);}
-.q-note p{color:var(--text-dim);font-weight:300;font-size:1.06rem;line-height:1.75;margin-bottom:14px;}
+.q-note{margin-top:56px;background:linear-gradient(160deg,rgba(10,32,54,0.22),rgba(3,18,34,0.3));border:1px solid rgba(235,189,87,0.22);border-radius:18px;padding:38px 36px;position:relative;overflow:hidden;}
+.q-note::before{content:'';position:absolute;top:0;right:0;width:160px;height:160px;background-image:url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ebbd57' stroke-opacity='0.16' stroke-width='1'%3E%3Cpath d='M40 4 L50 30 L76 40 L50 50 L40 76 L30 50 L4 40 L30 30 Z'/%3E%3C/g%3E%3C/svg%3E");background-size:80px 80px;opacity:0.7;pointer-events:none;}
+.q-note h3{font-family:var(--q-display);font-weight:700;font-size:1.3rem;margin-bottom:16px;color:var(--q-light);}
+.q-note p{color:var(--text-dim);font-weight:400;font-size:1.06rem;line-height:1.75;margin-bottom:14px;}
 .q-note p:last-child{margin-bottom:0;}
-.q-note p a{color:var(--q-light);text-decoration:none;border-bottom:1px solid rgba(82,183,136,0.4);}
+.q-note p a{color:var(--q-light);text-decoration:none;border-bottom:1px solid rgba(235,189,87,0.4);}
 .q-note p a:hover{border-color:var(--q-light);}
 
 /* CTA */
 .q-cta-row{margin:68px auto 12px;text-align:center;}
-.q-cta{display:inline-flex;align-items:center;gap:10px;background:var(--q-mid);color:#08130d;text-decoration:none;font-family:var(--font-display);font-weight:700;font-size:1.0rem;padding:16px 34px;border-radius:12px;box-shadow:0 8px 30px rgba(82,183,136,0.28);transition:transform 0.15s,box-shadow 0.2s,filter 0.2s;}
-.q-cta:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 12px 38px rgba(82,183,136,0.42);}
-.q-pass{text-align:center;margin-top:20px;color:var(--muted);font-weight:300;font-size:0.96rem;font-style:italic;}
+.q-cta{display:inline-flex;align-items:center;gap:10px;background:var(--q-mid);color:#031222;text-decoration:none;font-family:var(--q-display);font-weight:700;font-size:1.0rem;padding:16px 34px;border-radius:12px;box-shadow:0 8px 30px rgba(235,189,87,0.28);transition:transform 0.15s,box-shadow 0.2s,filter 0.2s;}
+.q-cta:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 12px 38px rgba(235,189,87,0.42);}
+.q-pass{text-align:center;margin-top:20px;color:var(--muted);font-weight:400;font-size:0.96rem;font-style:italic;}
 
-.reveal{opacity:0;transform:translateY(18px);transition:opacity 0.7s ease,transform 0.7s ease;}
-.reveal.visible{opacity:1;transform:none;}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;}}
 
 @media (max-width:760px){
   .q-note{padding:30px 24px;}
@@ -221,14 +225,13 @@ a{color:inherit;}
 
 /* hero feature pills */
 .q-pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px;}
-.q-pill{display:inline-flex;align-items:center;gap:7px;background:rgba(82,183,136,0.10);border:1px solid rgba(82,183,136,0.30);color:var(--q-light);font-size:0.78rem;font-weight:500;padding:7px 14px;border-radius:100px;transition:transform .18s,border-color .18s,box-shadow .18s;}
+.q-pill{display:inline-flex;align-items:center;gap:7px;background:rgba(235,189,87,0.08);border:1px solid rgba(235,189,87,0.26);color:var(--q-light);font-size:0.86rem;font-weight:500;padding:7px 14px;border-radius:100px;}
 .q-pill svg{width:14px;height:14px;flex-shrink:0;}
-.q-pill:hover{transform:translateY(-2px);border-color:rgba(82,183,136,0.55);box-shadow:0 4px 14px rgba(82,183,136,0.18);}
 .q-a11y{display:flex;flex-direction:column;align-items:center;gap:7px;margin-top:18px;}
-.q-a11y-sub{font-size:0.7rem;font-weight:400;letter-spacing:0.02em;color:rgba(82,183,136,0.62);}
+.q-a11y-sub{font-size:0.7rem;font-weight:400;letter-spacing:0.02em;color:rgba(235,189,87,0.62);}
 .q-hero[dir="rtl"] .q-a11y-sub{direction:rtl;}
-/* accessibility BADGE — a credential, not a touchable feature: flatter, muted, dashed, no hover lift */
-.q-badge{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px dashed rgba(122,132,153,0.45);color:var(--muted,#7a8499);font-size:0.72rem;font-weight:500;letter-spacing:0.04em;text-transform:uppercase;padding:6px 14px;border-radius:8px;}
+/* accessibility BADGE, a credential, not a touchable feature: flatter, muted, dashed, no hover lift */
+.q-badge{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px dashed rgba(122,132,153,0.45);color:var(--muted,#7a8499);font-size:0.82rem;font-weight:500;padding:6px 14px;border-radius:8px;}
 .q-badge svg{width:14px;height:14px;flex-shrink:0;color:rgba(122,132,153,0.85);}
 .q-badge-sub{font-size:0.64rem;font-weight:400;letter-spacing:0.02em;color:rgba(122,132,153,0.7);text-transform:none;padding-left:8px;border-left:1px solid rgba(122,132,153,0.3);}
 .q-hero[dir="rtl"] .q-badge-sub{padding-left:0;padding-right:8px;border-left:none;border-right:1px solid rgba(122,132,153,0.3);}
@@ -245,26 +248,27 @@ a{color:inherit;}
           mask-image:radial-gradient(ellipse 130% 130% at 0% 100%,#000 32%,transparent 80%);}
 .q-fcard>.q-fic,.q-fcard>h4,.q-fcard>p{position:relative;z-index:1;}
 .q-fcard::before{content:'';position:absolute;top:0;left:22px;right:22px;height:2px;background:linear-gradient(90deg,transparent,var(--q-mid),transparent);opacity:0.7;z-index:2;}
-.q-fcard:hover{transform:translateY(-4px);border-color:rgba(82,183,136,0.4);box-shadow:0 16px 40px rgba(0,0,0,0.35);}
-.q-fic{width:42px;height:42px;border-radius:11px;background:var(--q-dim);border:1px solid rgba(82,183,136,0.3);display:flex;align-items:center;justify-content:center;color:var(--q-mid);margin-bottom:14px;}
+.q-fcard.q-exp:hover{border-color:rgba(235,189,87,0.4);}
+.q-fcard.q-exp:active{transform:scale(.99);}
+.q-fic{width:42px;height:42px;border-radius:11px;background:var(--q-dim);border:1px solid rgba(235,189,87,0.3);display:flex;align-items:center;justify-content:center;color:var(--q-mid);margin-bottom:14px;}
 .q-fic svg{width:21px;height:21px;}
-.q-fcard h4{font-family:var(--font-display);font-weight:700;font-size:1.02rem;margin-bottom:8px;letter-spacing:-0.01em;}
-.q-fcard p{color:var(--text-dim);font-weight:300;font-size:0.9rem;line-height:1.6;}
-/* subtle keyword emphasis — tinted color + faint underline, not bold */
-.q-kw{color:var(--q-light);font-weight:400;border-bottom:1px solid rgba(127,214,164,0.28);padding-bottom:0.5px;}
+.q-fcard h4{font-family:var(--q-display);font-weight:700;font-size:1.02rem;margin-bottom:8px;letter-spacing:-0.01em;}
+.q-fcard p{color:var(--text-dim);font-weight:400;font-size:0.9rem;line-height:1.6;}
+/* subtle keyword emphasis, tinted color + faint underline, not bold */
+.q-kw{color:var(--q-light);font-weight:400;border-bottom:1px solid rgba(248,202,101,0.28);padding-bottom:0.5px;}
 @media(max-width:860px){.q-feature-grid{columns:2;}}
 @media(max-width:560px){.q-feature-grid{columns:1;}}
 /* real app banner */
-.q-realapp{display:flex;gap:20px;align-items:center;background:linear-gradient(150deg,rgba(26,77,58,0.3),rgba(20,24,32,0.4));border:1px solid rgba(82,183,136,0.28);border-radius:18px;padding:28px 30px;}
-.q-realapp-ic{flex-shrink:0;width:52px;height:52px;border-radius:13px;background:var(--q-dim);border:1px solid rgba(82,183,136,0.3);display:flex;align-items:center;justify-content:center;color:var(--q-mid);}
+.q-realapp{display:flex;gap:20px;align-items:center;background:linear-gradient(150deg,rgba(10,32,54,0.3),rgba(3,18,34,0.4));border:1px solid rgba(235,189,87,0.28);border-radius:18px;padding:28px 30px;}
+.q-realapp-ic{flex-shrink:0;width:52px;height:52px;border-radius:13px;background:var(--q-dim);border:1px solid rgba(235,189,87,0.3);display:flex;align-items:center;justify-content:center;color:var(--q-mid);}
 .q-realapp-ic svg{width:26px;height:26px;}
-.q-realapp h4{font-family:var(--font-display);font-weight:700;font-size:1.1rem;margin-bottom:7px;letter-spacing:-0.01em;color:var(--text);}
-.q-realapp p{color:var(--text-dim);font-weight:300;font-size:0.98rem;line-height:1.65;}
+.q-realapp h4{font-family:var(--q-display);font-weight:700;font-size:1.1rem;margin-bottom:7px;letter-spacing:-0.01em;color:var(--text);}
+.q-realapp p{color:var(--text-dim);font-weight:400;font-size:0.98rem;line-height:1.65;}
 @media(max-width:560px){.q-realapp{flex-direction:column;text-align:center;align-items:center;}}
 
 /* ============ SECTION DIVIDER (recurring gold seal motif) ============ */
 .q-divider{display:flex;align-items:center;gap:14px;margin:56px 0 0;}
-.q-divider-line{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(201,162,39,0.4),transparent);}
+.q-divider-line{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(235,189,87,0.4),transparent);}
 .q-divider-star{flex-shrink:0;width:12px;height:12px;color:var(--q-gold);opacity:0.75;}
 .q-divider-star svg{width:100%;height:100%;}
 
@@ -274,32 +278,32 @@ a{color:inherit;}
 .q-bead:last-child{padding-bottom:0;}
 .q-bead:not(:last-child)::before{
   content:'';position:absolute;left:6px;top:20px;bottom:0;width:2px;
-  background:linear-gradient(to bottom,rgba(82,183,136,0.42),rgba(82,183,136,0.12));
+  background:linear-gradient(to bottom,rgba(235,189,87,0.42),rgba(235,189,87,0.12));
   z-index:1;
 }
 .q-bead-dot{
   flex-shrink:0;width:14px;height:14px;border-radius:50%;margin-top:6px;
-  background:var(--q-mid);box-shadow:0 0 0 3px var(--bg),0 0 0 4px rgba(82,183,136,0.3);
+  background:var(--q-mid);box-shadow:0 0 0 3px var(--bg),0 0 0 4px rgba(235,189,87,0.3);
   position:relative;z-index:2;
 }
 .q-bead-dot--gold{
   background:var(--q-gold);
-  box-shadow:0 0 0 3px var(--bg),0 0 0 4px rgba(201,162,39,0.4),0 0 16px rgba(201,162,39,0.5);
+  box-shadow:0 0 0 3px var(--bg),0 0 0 4px rgba(235,189,87,0.4),0 0 16px rgba(235,189,87,0.5);
 }
 .q-bead-dot--large{width:20px;height:20px;margin-top:2px;}
-.q-bead p{margin:0;color:var(--text-dim);font-weight:300;font-size:1.02rem;line-height:1.7;}
+.q-bead p{margin:0;color:var(--text-dim);font-weight:400;font-size:1.02rem;line-height:1.7;}
 .q-bead .pull{margin:0;padding:0;border:none;font-size:1.14rem;font-weight:500;color:var(--text);}
 .q-bead--seal p{
   font-size:1.06rem;font-weight:400;color:var(--text);line-height:1.75;
-  background:linear-gradient(160deg,rgba(26,77,58,0.28),rgba(20,24,32,0.2));
-  border:1px solid rgba(201,162,39,0.28);border-radius:14px;padding:20px 22px;
+  background:linear-gradient(160deg,rgba(10,32,54,0.28),rgba(3,18,34,0.2));
+  border:1px solid rgba(235,189,87,0.28);border-radius:14px;padding:20px 22px;
 }
 [dir="rtl"] .q-bead{flex-direction:row-reverse;}
 [dir="rtl"] .q-bead:not(:last-child)::before{left:auto;right:6px;}
 
 /* feature chips inside the "grew into a reference" beat */
 .q-chip{
-  display:inline-block;background:rgba(82,183,136,0.11);border:1px solid rgba(82,183,136,0.32);
+  display:inline-block;background:rgba(235,189,87,0.11);border:1px solid rgba(235,189,87,0.32);
   color:var(--q-light);font-size:0.85em;font-weight:500;padding:2px 11px;border-radius:100px;
   margin:2px 3px;white-space:nowrap;line-height:1.9;
 }
@@ -307,7 +311,7 @@ a{color:inherit;}
 /* ============ HIJRA ROUTE (About the name) ============ */
 .q-hijra-route{margin:6px 0 26px;padding:8px 0;}
 .q-hijra-svg{width:100%;height:auto;max-width:420px;display:block;margin:0 auto;overflow:visible;}
-.q-hijra-label{font-family:var(--font-body);font-size:9px;font-weight:500;fill:var(--muted);}
+.q-hijra-label{font-family:var(--q-text);font-size:9px;font-weight:500;fill:var(--muted);}
 .q-hijra-label--gold{fill:var(--q-gold);font-weight:700;}
 .q-hijra-path{
   stroke-dasharray:340;stroke-dashoffset:340;
@@ -318,7 +322,7 @@ a{color:inherit;}
 .q-hijra-route.visible .q-hijra-quba{animation:q-hijra-pulse 1.4s ease-out 1.3s 1;}
 @keyframes q-hijra-pulse{
   0%{transform:scale(1);}
-  35%{transform:scale(1.7);filter:drop-shadow(0 0 6px rgba(201,162,39,0.9));}
+  35%{transform:scale(1.7);filter:drop-shadow(0 0 6px rgba(235,189,87,0.9));}
   100%{transform:scale(1);}
 }
 @media(prefers-reduced-motion:reduce){
@@ -332,14 +336,13 @@ a{color:inherit;}
   background:var(--surface);border:1px solid var(--border);border-radius:14px;
   padding:20px 20px 18px;transition:border-color .2s,transform .2s;
 }
-.q-principle-card:hover{border-color:rgba(82,183,136,0.35);transform:translateY(-2px);}
 .q-principle-ic{
   width:34px;height:34px;border-radius:9px;background:var(--q-dim);
-  border:1px solid rgba(82,183,136,0.28);display:flex;align-items:center;justify-content:center;
+  border:1px solid rgba(235,189,87,0.28);display:flex;align-items:center;justify-content:center;
   color:var(--q-mid);margin-bottom:12px;
 }
 .q-principle-ic svg{width:18px;height:18px;}
-.q-principle-card p{margin:0;font-size:0.92rem;line-height:1.65;color:var(--text-dim);font-weight:300;}
+.q-principle-card p{margin:0;font-size:0.92rem;line-height:1.65;color:var(--text-dim);font-weight:400;}
 .q-principle-card p strong{color:var(--text);font-weight:600;display:block;margin-bottom:4px;font-size:0.96rem;}
 .q-source-close{margin-top:6px;color:var(--text-dim);font-style:italic;font-size:0.98rem;}
 @media(max-width:760px){.q-principles-grid{grid-template-columns:1fr 1fr;}}
@@ -349,30 +352,29 @@ a{color:inherit;}
  * content counts. Numbers are pulled from the source at build time by hand
  * rather than computed live, they change slowly and a wrong live count is
  * worse than a stale honest one. Update them when they move. */
-.q-stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0 18px;}
+.q-stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0 18px;}
 .q-stat{
   background:var(--surface);border:1px solid var(--border);border-radius:14px;
   padding:20px 18px;text-align:center;transition:border-color .2s,transform .2s;
 }
-.q-stat:hover{border-color:rgba(82,183,136,0.35);transform:translateY(-2px);}
 .q-stat-n{
-  font-family:var(--font-display);font-weight:800;letter-spacing:-0.02em;
+  font-family:var(--q-display);font-weight:800;letter-spacing:-0.02em;
   font-size:clamp(1.5rem,3vw,1.9rem);color:var(--q-light);line-height:1.1;
 }
-.q-stat-l{margin-top:6px;font-size:0.84rem;line-height:1.5;color:var(--text-dim);font-weight:300;}
-.q-stat.gold .q-stat-n{color:var(--gold);}
+.q-stat-l{margin-top:6px;font-size:0.84rem;line-height:1.5;color:var(--text-dim);font-weight:400;}
+.q-stat.gold .q-stat-n{color:var(--q-gold);}
 .q-counts{
   background:var(--surface);border:1px solid var(--border);border-radius:14px;
   padding:18px 20px;margin-bottom:18px;
 }
 .q-counts ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;}
-.q-counts li{font-size:0.9rem;line-height:1.6;color:var(--text-dim);font-weight:300;}
+.q-counts li{font-size:0.9rem;line-height:1.6;color:var(--text-dim);font-weight:400;}
 .q-counts li b{color:var(--text);font-weight:600;font-variant-numeric:tabular-nums;}
-.q-stats-sub{font-family:var(--font-display);font-weight:700;font-size:0.82rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--q-mid);margin:20px 0 10px;}
+.q-stats-sub{font-family:var(--q-display);font-weight:600;font-size:1.12rem;color:var(--text);margin:26px 0 10px;}
 .q-stats-note{margin-top:2px;color:var(--text-dim);font-style:italic;font-size:0.98rem;}
 .q-more-line{margin:10px 2px 0;font-size:0.86rem;color:var(--muted);font-style:italic;}
 
-/* Feature spotlight ("Not just read it") — sits between the headline stats
+/* Feature spotlight ("Not just read it"), sits between the headline stats
  * and the by-category counts. Distinct card style from .q-stat/.q-counts on
  * purpose: this block is selling capability, not scale, so it gets its own
  * icon-forward, punchier treatment. */
@@ -383,124 +385,69 @@ a{color:inherit;}
   padding:18px 18px 16px;transition:border-color .2s,transform .2s,box-shadow .2s;
   display:flex;flex-direction:column;gap:8px;
 }
-.q-feature-chip:hover{border-color:rgba(82,183,136,0.4);transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,0.22);}
-.q-feature-ic{font-size:1.7rem;line-height:1;}
-.q-feature-tx strong{display:block;font-family:var(--font-display);font-weight:700;font-size:0.98rem;color:var(--q-light);margin-bottom:4px;}
-.q-feature-tx span{font-size:0.88rem;line-height:1.55;color:var(--text-dim);font-weight:300;}
-@media(max-width:760px){.q-stats-grid{grid-template-columns:1fr 1fr;}.q-feature-grid{grid-template-columns:1fr 1fr;}}
+.q-feature-ic{width:22px;height:22px;color:var(--q-gold);}
+.q-feature-ic svg{width:100%;height:100%;}
+.q-feature-tx strong{display:block;font-family:var(--q-display);font-weight:700;font-size:0.98rem;color:var(--q-light);margin-bottom:4px;}
+.q-feature-tx span{font-size:0.88rem;line-height:1.55;color:var(--text-dim);font-weight:400;}
+@media(max-width:760px){.q-feature-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:520px){.q-stats-grid{grid-template-columns:1fr;}}
 @media(max-width:520px){.q-feature-grid{grid-template-columns:1fr;}}
 
-/* ============ FEATURE RAIN ============ */
-#quba-rain{
-  position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;
-  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,0.55) 14%,rgba(0,0,0,0.8) 42%,transparent 86%);
-  mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,0.55) 14%,rgba(0,0,0,0.8) 42%,transparent 86%);
-}
-.qr-drop{
-  position:absolute;top:-3em;
-  font-family:var(--font-body);font-size:0.78rem;font-weight:600;
-  letter-spacing:0.05em;white-space:normal;max-width:158px;line-height:1.3;
-  color:var(--q-mid);
-  will-change:transform,opacity;
-  animation-name:qr-fall;
-  animation-timing-function:linear;
-  animation-iteration-count:infinite;
-}
-.qr-drop--left{text-align:left;}
-.qr-drop--right{text-align:right;}
-@keyframes qr-fall{
-  0%  {transform:translateY(0);   opacity:0;}
-  6%  {opacity:1;}
-  88% {opacity:0.55;}
-  100%{transform:translateY(var(--fall-dist,110vh)); opacity:0;}
-}
-/* PROMINENT drops: same fall path, but flash gold + scale up once mid-fall,
-   like the word catches a beam of light on the way down. */
-.qr-drop--prominent{
-  font-weight:800;
-  color:var(--q-mid);
-  animation-name:qr-fall-prominent;
-  animation-timing-function:linear;
-  animation-iteration-count:infinite;
-  z-index:1;
-}
-@keyframes qr-fall-prominent{
-  0%   {transform:translateY(0) scale(1);
-        opacity:0; color:var(--q-mid);
-        text-shadow:0 0 0 rgba(201,162,39,0);}
-  6%   {opacity:0.9;}
-  36%  {transform:translateY(calc(var(--fall-dist,110vh) * 0.36)) scale(1);
-        opacity:0.9; color:var(--q-mid);
-        text-shadow:0 0 0 rgba(201,162,39,0);}
-  46%  {transform:translateY(calc(var(--fall-dist,110vh) * 0.46)) scale(1.26);
-        opacity:1; color:var(--q-gold);
-        text-shadow:0 0 10px rgba(201,162,39,0.9),0 0 26px rgba(201,162,39,0.5);}
-  58%  {transform:translateY(calc(var(--fall-dist,110vh) * 0.58)) scale(1);
-        opacity:0.9; color:var(--q-mid);
-        text-shadow:0 0 0 rgba(201,162,39,0);}
-  90%  {opacity:0.6;}
-  100% {transform:translateY(var(--fall-dist,110vh)) scale(1); opacity:0;}
-}
-@media(prefers-reduced-motion:reduce){#quba-rain{display:none;}}
 
 /* ============ ADDED: HOMEPAGE STRUCTURE ============ */
 :root{--q-rail-h:52px;}
 
 /* --- hero: live "right now" card --- */
-.q-now{margin:26px auto 0;max-width:420px;background:linear-gradient(150deg,rgba(28,34,48,0.86),rgba(16,36,27,0.72));border:1px solid rgba(82,183,136,0.26);border-radius:16px;padding:16px 20px 14px;text-align:center;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 34px rgba(0,0,0,0.28);}
-.q-now-label{font-size:0.64rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--q-light);opacity:0.85;font-weight:600;}
-.q-now-time{font-family:var(--font-display);font-weight:800;font-size:clamp(1.9rem,5vw,2.4rem);letter-spacing:-0.02em;line-height:1.1;margin-top:6px;color:var(--text);font-variant-numeric:tabular-nums;}
-.q-now-dates{margin-top:8px;font-size:0.86rem;color:var(--text-dim);font-weight:300;line-height:1.6;}
+.q-now{margin:26px auto 0;max-width:420px;background:linear-gradient(150deg,rgba(10,32,54,0.86),rgba(3,18,34,0.72));border:1px solid rgba(235,189,87,0.26);border-radius:16px;padding:16px 20px 14px;text-align:center;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 34px rgba(0,0,0,0.28);}
+.q-now-label{font-size:0.9rem;color:var(--q-light);font-weight:500;}
+.q-now-time{font-family:var(--q-display);font-weight:800;font-size:clamp(1.9rem,5vw,2.4rem);letter-spacing:-0.02em;line-height:1.1;margin-top:6px;color:var(--text);font-variant-numeric:tabular-nums;}
+.q-now-dates{margin-top:8px;font-size:0.86rem;color:var(--text-dim);font-weight:400;line-height:1.6;}
 .q-now-hijri{color:var(--q-light);}
-.q-now-foot{margin-top:10px;padding-top:9px;border-top:1px solid rgba(82,183,136,0.16);font-size:0.7rem;color:var(--muted);font-weight:300;line-height:1.55;}
+.q-now-foot{margin-top:10px;padding-top:9px;border-top:1px solid rgba(235,189,87,0.16);font-size:0.7rem;color:var(--muted);font-weight:400;line-height:1.55;}
 .q-now-tz{color:var(--text-dim);}
 
 /* --- hero: actions --- */
 .q-hero-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px;}
-.q-btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--q-mid);color:#08130d;text-decoration:none;font-family:var(--font-display);font-weight:700;font-size:0.95rem;padding:14px 28px;border-radius:12px;box-shadow:0 8px 30px rgba(82,183,136,0.28);transition:transform .15s,box-shadow .2s,filter .2s;}
-.q-btn-primary:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 12px 38px rgba(82,183,136,0.42);}
-.q-btn-ghost{display:inline-flex;align-items:center;gap:9px;background:rgba(82,183,136,0.07);color:var(--q-light);text-decoration:none;font-family:var(--font-display);font-weight:600;font-size:0.95rem;padding:14px 24px;border-radius:12px;border:1px solid rgba(82,183,136,0.30);transition:transform .15s,border-color .2s,background .2s;}
-.q-btn-ghost:hover{transform:translateY(-2px);border-color:rgba(82,183,136,0.6);background:rgba(82,183,136,0.13);}
+.q-btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--q-mid);color:#031222;text-decoration:none;font-family:var(--q-display);font-weight:700;font-size:0.95rem;padding:14px 28px;border-radius:12px;box-shadow:0 8px 30px rgba(235,189,87,0.28);transition:transform .15s,box-shadow .2s,filter .2s;}
+.q-btn-primary:active,.q-btn-ghost:active,.q-cta:active{transform:scale(.97);}
+.q-btn-primary:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 12px 38px rgba(235,189,87,0.42);}
+.q-btn-ghost{display:inline-flex;align-items:center;gap:9px;background:rgba(235,189,87,0.07);color:var(--q-light);text-decoration:none;font-family:var(--q-display);font-weight:600;font-size:0.95rem;padding:14px 24px;border-radius:12px;border:1px solid rgba(235,189,87,0.30);transition:transform .15s,border-color .2s,background .2s;}
+.q-btn-ghost:hover{transform:translateY(-2px);border-color:rgba(235,189,87,0.6);background:rgba(235,189,87,0.13);}
 .q-btn-primary svg,.q-btn-ghost svg{width:16px;height:16px;flex-shrink:0;}
 
-/* --- hero: scroll cue --- */
-.q-cue{margin-top:34px;display:flex;flex-direction:column;align-items:center;gap:7px;color:rgba(232,236,244,0.62);font-size:0.74rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;}
-.q-cue svg{width:20px;height:20px;animation:q-cue-bob 2.4s ease-in-out infinite;}
-@keyframes q-cue-bob{0%,100%{transform:translateY(0);opacity:0.55;}50%{transform:translateY(5px);opacity:1;}}
 
 /* --- sticky section rail --- */
-.q-rail{position:sticky;top:var(--nav-h);z-index:40;background:rgba(14,17,24,0.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(82,183,136,0.26);border-bottom:1px solid rgba(82,183,136,0.14);}
+.q-rail{position:sticky;top:var(--nav-h);z-index:40;background:rgba(1,10,23,0.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(235,189,87,0.26);border-bottom:1px solid rgba(235,189,87,0.14);}
 .q-rail-inner{max-width:900px;margin:0 auto;display:flex;gap:8px;align-items:center;overflow-x:auto;padding:11px 20px;scrollbar-width:none;-ms-overflow-style:none;}
 .q-rail-inner::-webkit-scrollbar{display:none;}
 .q-rail-link{flex:0 0 auto;text-decoration:none;color:var(--text-dim);font-size:0.78rem;font-weight:500;padding:7px 15px;border-radius:100px;border:1px solid transparent;white-space:nowrap;transition:color .18s,background .18s,border-color .18s;}
-.q-rail-link:hover{color:var(--q-light);background:rgba(82,183,136,0.09);}
-.q-rail-link.current{color:var(--q-light);background:rgba(82,183,136,0.14);border-color:rgba(82,183,136,0.34);}
+.q-rail-link:hover{color:var(--q-light);background:rgba(235,189,87,0.09);}
+.q-rail-link.current{color:var(--q-light);background:rgba(235,189,87,0.14);border-color:rgba(235,189,87,0.34);}
 
 [id]{scroll-margin-top:calc(var(--nav-h) + var(--q-rail-h) + 18px);}
 @media(max-width:560px){.q-rail-inner{padding:8px 14px;}.q-rail-link{font-size:0.74rem;padding:6px 12px;}}
 
 /* --- trust card (sourcing integrity, paired with free card) --- */
 .q-trust{margin-top:16px;}
-.q-trust .q-free-inner{background:linear-gradient(150deg,rgba(20,30,48,0.60),rgba(14,20,36,0.65));border-color:rgba(100,140,200,0.28);}
+.q-trust .q-free-inner{background:linear-gradient(150deg,rgba(10,32,54,0.75),rgba(1,10,23,0.7));border-color:rgba(19,130,130,0.45);}
 .q-trust .q-free-inner h2{color:var(--text);font-size:1.22rem;}
-.q-trust .q-free-bg{color:rgba(100,160,220,0.55);}
+.q-trust .q-free-bg{color:rgba(19,130,130,0.8);}
 
 /* --- SEE IT showcase --- */
 .q-see{padding:48px 24px 48px;}
 .q-see-head{text-align:center;max-width:600px;margin:0 auto 16px;}
-.q-see-kicker{font-size:0.66rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--q-gold);font-weight:700;margin-bottom:10px;}
-.q-see-head h3{font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,3.2vw,1.9rem);letter-spacing:-0.02em;}
-.q-see-head p{margin-top:10px;color:var(--text-dim);font-weight:300;line-height:1.7;font-size:1.0rem;}
+.q-see-head h3{font-family:var(--q-display);font-weight:700;font-size:clamp(1.5rem,3.2vw,1.9rem);letter-spacing:-0.02em;}
+.q-see-head p{margin-top:10px;color:var(--text-dim);font-weight:400;line-height:1.7;font-size:1.0rem;}
 .q-see-tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:20px;}
-.q-see-tab{background:rgba(82,183,136,0.07);border:1px solid rgba(82,183,136,0.38);color:rgba(232,236,244,0.88);font-family:var(--font-body);font-size:0.78rem;font-weight:500;padding:8px 15px;border-radius:100px;cursor:pointer;transition:all .18s;}
-.q-see-tab:hover{color:var(--q-light);border-color:rgba(82,183,136,0.55);}
-.q-see-tab[aria-selected="true"]{background:rgba(82,183,136,0.20);border-color:rgba(82,183,136,0.65);color:var(--q-light);font-weight:600;}
+.q-see-tab{background:rgba(235,189,87,0.07);border:1px solid rgba(235,189,87,0.38);color:rgba(232,236,244,0.88);font-family:var(--q-text);font-size:0.78rem;font-weight:500;padding:8px 15px;border-radius:100px;cursor:pointer;transition:all .18s;}
+.q-see-tab:hover{color:var(--q-light);border-color:rgba(235,189,87,0.55);}
+.q-see-tab[aria-selected="true"]{background:rgba(235,189,87,0.20);border-color:rgba(235,189,87,0.65);color:var(--q-light);font-weight:600;}
 .q-see-stage{display:flex;align-items:center;justify-content:center;gap:38px;}
-.q-phone{position:relative;flex:0 0 auto;width:266px;height:552px;border-radius:38px;background:linear-gradient(160deg,#232b3e,#131820);border:1px solid rgba(255,255,255,0.13);box-shadow:0 30px 70px rgba(0,0,0,0.5),0 0 0 8px rgba(10,13,19,0.85),inset 0 1px 0 rgba(255,255,255,0.09);padding:10px;}
+.q-phone{position:relative;flex:0 0 auto;width:266px;height:552px;border-radius:38px;background:linear-gradient(160deg,#142537,#010a17);border:1px solid rgba(255,255,255,0.13);box-shadow:0 30px 70px rgba(0,0,0,0.5),0 0 0 8px rgba(1,10,23,0.85),inset 0 1px 0 rgba(255,255,255,0.09);padding:10px;}
 .q-phone::before{content:'';position:absolute;top:16px;left:50%;transform:translateX(-50%);width:74px;height:5px;border-radius:100px;background:rgba(0,0,0,0.55);z-index:5;}
-.q-phone-glow{position:absolute;inset:-40px;z-index:-1;background:radial-gradient(ellipse 60% 50% at 50% 40%,rgba(82,183,136,0.20),transparent 70%);filter:blur(12px);pointer-events:none;}
+.q-phone-glow{position:absolute;inset:-40px;z-index:-1;background:radial-gradient(ellipse 60% 50% at 50% 40%,rgba(235,189,87,0.20),transparent 70%);filter:blur(12px);pointer-events:none;}
 .q-screen{position:relative;width:100%;height:100%;border-radius:30px;overflow:hidden;background:var(--q-bg);}
-.q-screen::after{content:'';position:absolute;left:0;right:0;bottom:0;height:72px;background:linear-gradient(to bottom,transparent,rgba(8,14,12,0.62));pointer-events:none;z-index:4;border-bottom-left-radius:30px;border-bottom-right-radius:30px;}
+.q-screen::after{content:'';position:absolute;left:0;right:0;bottom:0;height:72px;background:linear-gradient(to bottom,transparent,rgba(1,10,23,0.62));pointer-events:none;z-index:4;border-bottom-left-radius:30px;border-bottom-right-radius:30px;}
 .q-slide{position:absolute;inset:0;opacity:0;transition:opacity .5s ease;pointer-events:none;}
 .q-slide.on{opacity:1;pointer-events:auto;}
 .q-slide img{width:100%;height:100%;object-fit:cover;display:block;}
@@ -508,32 +455,32 @@ a{color:inherit;}
 .q-cap{display:none;}
 .q-cap.on{display:block;animation:q-cap-in .45s ease;}
 @keyframes q-cap-in{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
-.q-cap h4{font-family:var(--font-display);font-weight:700;font-size:1.16rem;margin-bottom:10px;color:var(--q-light);letter-spacing:-0.01em;}
-.q-cap p{color:var(--text-dim);font-weight:300;line-height:1.72;font-size:0.95rem;}
-.q-see-note{text-align:center;margin-top:26px;font-size:0.72rem;color:var(--muted);font-weight:300;}
+.q-cap h4{font-family:var(--q-display);font-weight:700;font-size:1.16rem;margin-bottom:10px;color:var(--q-light);letter-spacing:-0.01em;}
+.q-cap p{color:var(--text-dim);font-weight:400;line-height:1.72;font-size:0.95rem;}
+.q-see-note{text-align:center;margin-top:26px;font-size:0.72rem;color:var(--muted);font-weight:400;}
 @media(max-width:820px){.q-see-stage{flex-direction:column;gap:26px;}.q-see-caption{max-width:440px;text-align:center;}}
 @media(max-width:420px){.q-phone{width:232px;height:482px;border-radius:34px;}}
 
 /* --- abstract mock screens (fallback until real captures are dropped in) --- */
-.q-mock{position:absolute;inset:0;padding:30px 18px 18px;display:flex;flex-direction:column;gap:12px;background:linear-gradient(175deg,#12281d,#0d1a14 60%,#101c16);}
-.q-mock-bar{height:8px;border-radius:100px;background:rgba(82,183,136,0.20);}
+.q-mock{position:absolute;inset:0;padding:30px 18px 18px;display:flex;flex-direction:column;gap:12px;background:linear-gradient(175deg,#0a2036,#031222 60%,#081c2f);}
+.q-mock-bar{height:8px;border-radius:100px;background:rgba(235,189,87,0.20);}
 .q-mock-bar.w40{width:40%;}.q-mock-bar.w55{width:55%;}.q-mock-bar.w70{width:70%;}.q-mock-bar.w85{width:85%;}.q-mock-bar.w100{width:100%;}
-.q-mock-bar.gold{background:rgba(201,162,39,0.34);}
+.q-mock-bar.gold{background:rgba(235,189,87,0.34);}
 .q-mock-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:2px;}
-.q-mock-dot{width:22px;height:22px;border-radius:8px;background:rgba(82,183,136,0.22);}
-.q-mock-ring{width:132px;height:132px;margin:6px auto 4px;border-radius:50%;border:7px solid rgba(82,183,136,0.16);border-top-color:var(--q-mid);border-right-color:var(--q-mid);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;}
-.q-mock-row{display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:11px;background:rgba(82,183,136,0.07);border:1px solid rgba(82,183,136,0.13);}
+.q-mock-dot{width:22px;height:22px;border-radius:8px;background:rgba(235,189,87,0.22);}
+.q-mock-ring{width:132px;height:132px;margin:6px auto 4px;border-radius:50%;border:7px solid rgba(235,189,87,0.16);border-top-color:var(--q-mid);border-right-color:var(--q-mid);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;}
+.q-mock-row{display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:11px;background:rgba(235,189,87,0.07);border:1px solid rgba(235,189,87,0.13);}
 .q-mock-row .q-mock-bar{flex:1;}
-.q-mock-row.hi{background:rgba(82,183,136,0.16);border-color:rgba(82,183,136,0.34);}
+.q-mock-row.hi{background:rgba(235,189,87,0.16);border-color:rgba(235,189,87,0.34);}
 .q-mock-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
-.q-mock-tile{height:66px;border-radius:12px;background:rgba(82,183,136,0.09);border:1px solid rgba(82,183,136,0.16);display:flex;flex-direction:column;justify-content:flex-end;gap:5px;padding:9px;}
-.q-mock-lines{display:flex;flex-direction:column;gap:9px;padding:12px;border-radius:12px;background:rgba(82,183,136,0.06);border:1px solid rgba(82,183,136,0.14);}
+.q-mock-tile{height:66px;border-radius:12px;background:rgba(235,189,87,0.09);border:1px solid rgba(235,189,87,0.16);display:flex;flex-direction:column;justify-content:flex-end;gap:5px;padding:9px;}
+.q-mock-lines{display:flex;flex-direction:column;gap:9px;padding:12px;border-radius:12px;background:rgba(235,189,87,0.06);border:1px solid rgba(235,189,87,0.14);}
 .q-mock-lines .q-mock-bar{align-self:flex-end;}
-.q-mock-compass{width:158px;height:158px;margin:14px auto;border-radius:50%;border:2px solid rgba(82,183,136,0.28);position:relative;display:flex;align-items:center;justify-content:center;}
-.q-mock-compass::after{content:'';position:absolute;width:3px;height:62px;border-radius:100px;background:linear-gradient(180deg,var(--q-gold),rgba(201,162,39,0));top:18px;transform-origin:bottom center;transform:rotate(38deg);}
+.q-mock-compass{width:158px;height:158px;margin:14px auto;border-radius:50%;border:2px solid rgba(235,189,87,0.28);position:relative;display:flex;align-items:center;justify-content:center;}
+.q-mock-compass::after{content:'';position:absolute;width:3px;height:62px;border-radius:100px;background:linear-gradient(180deg,var(--q-gold),rgba(235,189,87,0));top:18px;transform-origin:bottom center;transform:rotate(38deg);}
 .q-mock-compass span{width:16px;height:16px;border-radius:50%;background:var(--q-gold);opacity:0.85;}
-.q-mock-nav{margin-top:auto;display:flex;justify-content:space-around;padding-top:11px;border-top:1px solid rgba(82,183,136,0.14);}
-.q-mock-nav i{width:19px;height:19px;border-radius:6px;background:rgba(82,183,136,0.20);display:block;}
+.q-mock-nav{margin-top:auto;display:flex;justify-content:space-around;padding-top:11px;border-top:1px solid rgba(235,189,87,0.14);}
+.q-mock-nav i{width:19px;height:19px;border-radius:6px;background:rgba(235,189,87,0.20);display:block;}
 .q-mock-nav i:first-child{background:var(--q-mid);opacity:0.75;}
 
 /* --- rotating hero (matches the falqenview.com homepage pattern) --- */
@@ -547,62 +494,58 @@ a{color:inherit;}
 .q-fcard.q-exp{cursor:pointer;}
 .q-fcard.q-exp:focus-visible{outline:2px solid var(--q-mid);outline-offset:3px;}
 .q-fcard-clip{position:relative;overflow:hidden;transition:max-height .38s cubic-bezier(.4,0,.2,1);}
-.q-fcard-clip::after{content:'';position:absolute;left:0;right:0;bottom:0;height:42px;background:linear-gradient(180deg,rgba(28,34,48,0),var(--surface) 88%);pointer-events:none;opacity:1;transition:opacity .28s;}
+.q-fcard-clip::after{content:'';position:absolute;left:0;right:0;bottom:0;height:42px;background:linear-gradient(180deg,rgba(10,32,54,0),var(--surface) 88%);pointer-events:none;opacity:1;transition:opacity .28s;}
 .q-fcard.open .q-fcard-clip::after{opacity:0;}
 .q-fcard-clip.q-fits::after{display:none;}
-.q-fmore{position:relative;z-index:1;margin-top:11px;display:inline-flex;align-items:center;gap:6px;font-size:0.76rem;font-weight:600;color:var(--q-light);font-family:var(--font-body);background:none;border:0;padding:0;cursor:pointer;}
+.q-fmore{position:relative;z-index:1;margin-top:11px;display:inline-flex;align-items:center;gap:6px;font-size:0.76rem;font-weight:600;color:var(--q-light);font-family:var(--q-text);background:none;border:0;padding:0;cursor:pointer;}
 .q-fmore svg{width:13px;height:13px;transition:transform .3s;}
 .q-fcard.open .q-fmore svg{transform:rotate(180deg);}
 @media(max-width:560px){.q-feature-grid{grid-template-columns:1fr;}}
 
 /* --- closing "door is open" block --- */
-.q-door{margin:74px 0 0;position:relative;overflow:hidden;background-image:url('/assets/quba-door-bg.webp');background-size:cover;background-position:center 30%;border:1px solid rgba(82,183,136,0.28);border-radius:22px;padding:46px 34px 42px;text-align:center;}
-.q-door::before{content:'';position:absolute;inset:0;background:rgba(6,12,10,0.72);border-radius:22px;pointer-events:none;z-index:0;}
+.q-door{margin:74px 0 0;position:relative;overflow:hidden;background-image:url('/assets/quba-door-bg.webp');background-size:cover;background-position:center 30%;border:1px solid rgba(235,189,87,0.28);border-radius:22px;padding:46px 34px 42px;text-align:center;}
+.q-door::before{content:'';position:absolute;inset:0;background:rgba(1,10,23,0.72);border-radius:22px;pointer-events:none;z-index:0;}
 .q-door>*{position:relative;z-index:1;}
 .q-door-bg-img{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;z-index:0;background-image:url('/assets/quba-door-bg.webp');background-size:cover;background-position:center 30%;opacity:0.85;pointer-events:none;border-radius:22px;}
-.q-door-veil{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,18,12,0.20) 0%,rgba(10,18,12,0.05) 28%,rgba(10,18,12,0.30) 60%,rgba(10,18,12,0.78) 100%);border-radius:22px;pointer-events:none;}
+.q-door-veil{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(1,10,23,0.20) 0%,rgba(1,10,23,0.05) 28%,rgba(1,10,23,0.30) 60%,rgba(1,10,23,0.78) 100%);border-radius:22px;pointer-events:none;}
 .q-door-pattern{display:none;}
 .q-door>*{position:relative;z-index:2;}
-.q-door-fadein{opacity:0;transform:translateY(18px);transition:opacity 0.8s ease,transform 0.8s ease;}
-.q-door-fadein.q-door-visible{opacity:1;transform:none;}
-.q-door h3{font-family:var(--font-display);font-weight:800;font-size:clamp(1.5rem,3.4vw,2rem);letter-spacing:-0.02em;color:var(--q-light);}
-.q-door-sub{margin-top:12px;color:var(--text-dim);font-weight:300;line-height:1.75;font-size:1.02rem;max-width:520px;margin-left:auto;margin-right:auto;}
+.q-door h3{font-family:var(--q-display);font-weight:800;font-size:clamp(1.5rem,3.4vw,2rem);letter-spacing:-0.02em;color:var(--q-light);}
+.q-door-sub{margin-top:12px;color:var(--text-dim);font-weight:400;line-height:1.75;font-size:1.02rem;max-width:520px;margin-left:auto;margin-right:auto;}
 .q-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:32px auto 0;max-width:640px;text-align:left;}
-.q-step{background:rgba(14,17,24,0.42);border:1px solid rgba(82,183,136,0.18);border-radius:14px;padding:18px 17px;}
-.q-step-n{width:26px;height:26px;border-radius:9px;background:rgba(82,183,136,0.18);border:1px solid rgba(82,183,136,0.34);color:var(--q-light);font-family:var(--font-display);font-weight:700;font-size:0.78rem;display:flex;align-items:center;justify-content:center;margin-bottom:11px;}
-.q-step h4{font-family:var(--font-display);font-weight:700;font-size:0.95rem;margin-bottom:7px;letter-spacing:-0.01em;}
-.q-step p{color:var(--text-dim);font-weight:300;font-size:0.85rem;line-height:1.62;margin:0;}
+.q-step{background:rgba(1,10,23,0.42);border:1px solid rgba(235,189,87,0.18);border-radius:14px;padding:18px 17px;}
+.q-step-n{width:26px;height:26px;border-radius:9px;background:rgba(235,189,87,0.18);border:1px solid rgba(235,189,87,0.34);color:var(--q-light);font-family:var(--q-display);font-weight:700;font-size:0.78rem;display:flex;align-items:center;justify-content:center;margin-bottom:11px;}
+.q-step h4{font-family:var(--q-display);font-weight:700;font-size:0.95rem;margin-bottom:7px;letter-spacing:-0.01em;}
+.q-step p{color:var(--text-dim);font-weight:400;font-size:0.85rem;line-height:1.62;margin:0;}
 .q-door .q-cta-row{margin:32px auto 0;}
-.q-door-mercy{margin-top:6px;font-size:0.95rem;font-weight:300;font-style:italic;color:var(--q-mid);opacity:0.75;letter-spacing:0.02em;}
+.q-door-mercy{margin-top:6px;font-size:0.95rem;font-weight:400;font-style:italic;color:var(--q-mid);opacity:0.75;letter-spacing:0.02em;}
 .q-door-salaam{margin-top:34px;font-size:1.12rem;color:var(--q-mid);opacity:0.9;direction:rtl;}
-.q-door-close{margin-top:10px;color:var(--muted);font-weight:300;font-size:0.9rem;}
+.q-door-close{margin-top:10px;color:var(--muted);font-weight:400;font-size:0.9rem;}
 [dir="rtl"] .q-steps{text-align:right;}
 @media(max-width:640px){.q-steps{grid-template-columns:1fr;}.q-door{padding:38px 22px 36px;}}
 
-@media(prefers-reduced-motion:reduce){.q-cue svg{animation:none;}.q-slide{transition:none;}.q-fcard-clip{transition:none;}}
+@media(prefers-reduced-motion:reduce){.q-slide{transition:none;}.q-fcard-clip{transition:none;}}
 
 /* ── NOW ON GOOGLE PLAY (Oct 8 2026) ─────────────────────────────
    Hero spotlight card. Animated gradient border (mask trick), soft
    gold/green glow, one-time rise on load, pulsing "New" chip. The QR
    only shows on wider screens: on a phone the badge tap is the action. */
 .q-play{position:relative;display:flex;align-items:center;justify-content:center;gap:26px;max-width:560px;margin:26px auto 0;padding:22px 26px;border-radius:20px;
-  background:linear-gradient(150deg,rgba(26,77,58,0.62),rgba(16,36,27,0.82));
-  box-shadow:0 18px 50px -18px rgba(82,183,136,0.55),0 0 0 1px rgba(201,162,39,0.08),0 0 60px -20px rgba(201,162,39,0.45);
+  background:linear-gradient(150deg,rgba(10,32,54,0.62),rgba(3,18,34,0.82));
+  box-shadow:0 18px 50px -18px rgba(235,189,87,0.55),0 0 0 1px rgba(235,189,87,0.08),0 0 60px -20px rgba(235,189,87,0.45);
   animation:q-play-rise .8s cubic-bezier(.2,.8,.2,1) .35s both;}
 .q-play::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;
-  background:linear-gradient(110deg,rgba(201,162,39,0.35) 0%,rgba(127,214,164,0.55) 30%,#e8c547 46%,#fff6cf 50%,#e8c547 54%,rgba(127,214,164,0.55) 70%,rgba(201,162,39,0.35) 100%);
-  background-size:260% 100%;animation:q-play-sweep 5.5s linear infinite;
+  background:linear-gradient(120deg,rgba(235,189,87,0.25),rgba(248,202,101,0.7) 50%,rgba(235,189,87,0.25));
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);}
 .q-play-main{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;min-width:0;}
 .q-play-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
-.q-play-new{display:inline-flex;align-items:center;gap:6px;font-family:var(--font-display);font-size:0.66rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#1a1405;background:linear-gradient(135deg,#f1d36b,var(--q-gold));padding:4px 10px;border-radius:100px;box-shadow:0 0 18px rgba(201,162,39,0.45);}
-.q-play-new i{width:6px;height:6px;border-radius:50%;background:#1a1405;animation:q-play-dot 1.6s ease-in-out infinite;}
-.q-play-k{font-family:var(--font-display);font-weight:800;font-size:clamp(1.15rem,2.6vw,1.4rem);letter-spacing:-0.015em;color:var(--text);}
-.q-play-k em{font-style:normal;background:linear-gradient(135deg,var(--q-light),var(--q-gold));-webkit-background-clip:text;background-clip:text;color:transparent;}
-.q-play-sub{font-size:0.88rem;font-weight:300;color:var(--text-dim);line-height:1.5;}
+.q-play-new{display:inline-flex;align-items:center;font-size:0.8rem;font-weight:700;color:#031222;background:var(--q-gold);padding:2px 10px;border-radius:100px;}
+.q-play-k{font-family:var(--q-display);font-weight:800;font-size:clamp(1.15rem,2.6vw,1.4rem);letter-spacing:-0.015em;color:var(--text);}
+.q-play-k em{font-style:normal;}
+.q-play-sub{font-size:0.88rem;font-weight:400;color:var(--text-dim);line-height:1.5;}
 .q-gp{display:inline-flex;margin:4px 0 0 -9px;border-radius:12px;transition:transform .18s,filter .2s;}
 .q-gp img{display:block;height:66px;width:auto;}
-.q-gp:hover{transform:translateY(-2px);filter:drop-shadow(0 8px 18px rgba(82,183,136,0.35));}
+.q-gp:hover{transform:translateY(-2px);filter:drop-shadow(0 8px 18px rgba(235,189,87,0.35));}
 .q-gp:focus-visible{outline:2px solid var(--q-gold);outline-offset:3px;}
 .q-play-qr{flex-shrink:0;display:none;flex-direction:column;align-items:center;gap:8px;}
 .q-play-qr img{display:block;width:118px;height:118px;border-radius:12px;background:#fff;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,0.35);}
@@ -611,10 +554,8 @@ a{color:inherit;}
 @media(max-width:699px){.q-play{flex-direction:column;text-align:center;padding:20px 18px;}.q-play-main{align-items:center;text-align:center;}.q-play-top{justify-content:center;}.q-gp{margin:4px 0 0;}}
 .q-hero[dir="rtl"] .q-play-main,.q-play-main[dir="rtl"]{align-items:flex-end;text-align:right;}
 @media(max-width:699px){.q-hero[dir="rtl"] .q-play-main{align-items:center;text-align:center;}}
-@keyframes q-play-sweep{0%{background-position:100% 0}100%{background-position:-160% 0}}
 @keyframes q-play-rise{0%{opacity:0;transform:translateY(16px) scale(.97)}100%{opacity:1;transform:none}}
-@keyframes q-play-dot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.6)}}
-@media(prefers-reduced-motion:reduce){.q-play,.q-play::before,.q-play-new i{animation:none;}.q-gp{transition:none;}}
+@media(prefers-reduced-motion:reduce){.q-play{animation:none;}.q-gp{transition:none;}}
 /* secondary Play badges (real-app block, closing CTA) */
 .q-realapp-gp{margin-top:14px;}
 .q-realapp-gp .q-gp{margin-left:-9px;}
@@ -632,18 +573,13 @@ a{color:inherit;}
 
 <!-- ============ HERO ============ -->
 <section class="q-hero">
-  <div id="quba-rain" aria-hidden="true"></div>
   <div class="q-hero-glow"></div>
   <div class="q-hero-pattern"></div>
   <div class="q-hero-inner">
     <div class="q-crest">
-      <img src="/assets/quba.png" alt="Quba" width="96" height="96" style="object-fit:contain;border-radius:20px;">
+      <img src="/assets/quba-icon-192.webp" alt="" width="96" height="96" fetchpriority="high" decoding="async" style="object-fit:contain;border-radius:20px;">
     </div>
-    <div class="q-eyebrow-wrap">
-      <span class="q-star-seal" aria-hidden="true"><svg viewBox="0 0 80 80" fill="currentColor"><path d="M40 4 L50 30 L76 40 L50 50 L40 76 L30 50 L4 40 L30 30 Z"/></svg></span>
-      <div class="q-eyebrow">Quba</div>
-    </div>
-    <div class="q-hairline-gold" aria-hidden="true"></div>
+    <p class="q-wordmark">Quba</p>
     <div class="q-lang" role="group" aria-label="Language">
       <button class="q-lang-btn active" data-lang="en" lang="en">English</button>
       <button class="q-lang-btn" data-lang="bn" lang="bn">বাংলা<span class="q-audio-icon" data-audio="bn" role="button" aria-label="বাংলায় শুনুন" title="বাংলায় শুনুন"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><polygon points="3,2 13,8 3,14"/><path class="q-arc" d="M13.5 4.5 a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></button>
@@ -662,13 +598,13 @@ a{color:inherit;}
     </div>
 
     <div class="q-hero-actions">
-      <a href="https://quba.falqenview.com/" class="q-btn-primary">Open Quba<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://quba.falqenview.com/" class="q-btn-primary">Open Quba</a>
       <a href="#see" class="q-btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>See it first</a>
     </div>
     <div class="q-play" role="region" aria-label="Quba on Google Play">
       <div class="q-play-main">
         <div class="q-play-top">
-          <span class="q-play-new"><i aria-hidden="true"></i><span data-i18n="play_new">New</span></span>
+          <span class="q-play-new" data-i18n="play_new">New</span>
           <span class="q-play-k" data-i18n="play_k">Now on <em>Google Play</em></span>
         </div>
         <p class="q-play-sub" data-i18n="play_sub">Free for Android, available worldwide.</p>
@@ -688,10 +624,6 @@ a{color:inherit;}
     <div class="q-a11y">
       <span class="q-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"/></svg><span data-i18n="pill_all">Accessibility-first</span><span class="q-badge-sub" data-i18n="pill_all_t">Built to WCAG 2.1 AA</span></span>
     </div>
-    <div class="q-cue" aria-hidden="true">
-      <span>There is more below</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-    </div>
   </div>
 </section>
 
@@ -699,7 +631,6 @@ a{color:inherit;}
 <nav class="q-rail" id="q-rail" aria-label="Sections of this page">
   <div class="q-rail-inner">
     <a class="q-rail-link" href="#see" data-rail="see" data-i18n="rail_see">See it</a>
-    <a class="q-rail-link" href="#free" data-rail="free" data-i18n="free_h_short">Free, always</a>
     <a class="q-rail-link" href="#why" data-rail="why" data-i18n="why_h">Why this exists</a>
     <a class="q-rail-link" href="#name" data-rail="name" data-i18n="name_h">About the name</a>
     <a class="q-rail-link" href="#inside" data-rail="inside" data-i18n="inside_h">Everything inside</a>
@@ -710,15 +641,14 @@ a{color:inherit;}
 
 <!-- ============ SEE IT ============ -->
 <section class="wrap q-see" id="see">
-  <div class="q-see-head reveal">
-    <div class="q-see-kicker">A look inside</div>
+  <div class="q-see-head">
     <h3>A quiet invitation</h3>
     <p>A taste of what's waiting. Open it and discover the rest.</p>
   </div>
-  <div class="q-see-tabs reveal" role="tablist" aria-label="Screens">
+  <div class="q-see-tabs" role="tablist" aria-label="Screens">
     <button class="q-see-tab" role="tab" id="tab-today" aria-controls="slide-today" aria-selected="true" data-see="0">Today</button><button class="q-see-tab" role="tab" id="tab-prayers" aria-controls="slide-prayers" aria-selected="false" data-see="1">Prayers</button><button class="q-see-tab" role="tab" id="tab-learn" aria-controls="slide-learn" aria-selected="false" data-see="2">Learn to pray</button><button class="q-see-tab" role="tab" id="tab-quran" aria-controls="slide-quran" aria-selected="false" data-see="3">Qur'an</button><button class="q-see-tab" role="tab" id="tab-library" aria-controls="slide-library" aria-selected="false" data-see="4">Library</button><button class="q-see-tab" role="tab" id="tab-qibla" aria-controls="slide-qibla" aria-selected="false" data-see="5">Qibla</button>
   </div>
-  <div class="q-see-stage reveal">
+  <div class="q-see-stage">
     <div class="q-phone">
       <div class="q-phone-glow" aria-hidden="true"></div>
       <div class="q-screen">
@@ -729,13 +659,13 @@ a{color:inherit;}
       <div class="q-cap on" data-cap="0"><h4>Today, at a glance</h4><p>The prayer you are in, how long is left, and the day's times underneath, with the weather where you are. Most days it is the only screen you need.</p></div><div class="q-cap" data-cap="1"><h4>Every prayer, laid out</h4><p>The day's arc from Fajr to Isha, the rak'ahs for each prayer, and a Tasbih and Prayer Tracker one tap away.</p></div><div class="q-cap" data-cap="2"><h4>Learn to pray from zero</h4><p>Four steps for anyone new or coming back: wudu, the first two surahs, the steps of prayer, then praying along. Nothing is locked.</p></div><div class="q-cap" data-cap="3"><h4>The whole Qur'an, read or heard</h4><p>All 114 surahs, ten reciters, ten translation editions. Download for offline listening, with a sleep timer and lock screen controls.</p></div><div class="q-cap" data-cap="4"><h4>A library, not a starter pack</h4><p>Seven sections of reference, from the two sources through daily worship to the questions nobody prints on a poster. Every claim carries its citation.</p></div><div class="q-cap" data-cap="5"><h4>Which way, from right here</h4><p>A live compass toward the Kaaba, and the nearest masjids sorted by distance when you would rather pray in congregation.</p></div>
     </div>
   </div>
-  <p class="q-see-note">Screens from Quba 1.7.3. Every one of them works offline once the app has opened once.</p>
+  <p class="q-see-note">Screens from Quba 1.7.3.</p>
 </section>
 
 <!-- ============ FREE BANNER ============ -->
 <!-- ============ TRUST CARD ============ -->
 <div class="q-free q-trust">
-  <div class="q-free-inner reveal">
+  <div class="q-free-inner">
     <div class="q-free-bg" aria-hidden="true">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"/></svg>
     </div>
@@ -747,7 +677,7 @@ a{color:inherit;}
 <!-- ============ CONTENT ============ -->
 <section class="wrap">
 
-  <div class="q-block reveal" id="why">
+  <div class="q-block" id="why">
     <h3 data-i18n="why_h">Why this exists</h3>
     <div class="q-thread">
       <div class="q-bead">
@@ -768,7 +698,7 @@ a{color:inherit;}
       </div>
       <div class="q-bead">
         <span class="q-bead-dot" aria-hidden="true"></span>
-        <p data-i18n="why_p4">And if you have prayed your whole life, it is still for you. What started as a walkthrough grew into a full reference: <span class="q-chip">Adhkar</span><span class="q-chip">Du'as</span><span class="q-chip">99 Names</span><span class="q-chip">1,200+ Hadith</span><span class="q-chip">The Prophets</span><span class="q-chip">Seerah</span><span class="q-chip">Fasting</span><span class="q-chip">Purification</span><span class="q-chip">Zakat</span><span class="q-chip">Madhhab Differences</span>. It grew because every time an answer proved hard to find with a source attached, that became the next thing to build. Every claim carries its citation. Every ruling names its source.</p>
+        <p data-i18n="why_p4">And if you have prayed your whole life, it is still for you. What started as a walkthrough grew into a full reference: <span class="q-chip">Adhkar</span><span class="q-chip">Du'as</span><span class="q-chip">99 Names</span><span class="q-chip">1,200+ Hadith</span><span class="q-chip">The Prophets</span><span class="q-chip">Seerah</span><span class="q-chip">Fasting</span><span class="q-chip">Purification</span><span class="q-chip">Zakat</span><span class="q-chip">Madhhab Differences</span>. Every claim carries its citation. Every ruling names its source.</p>
       </div>
       <div class="q-bead q-bead--seal">
         <span class="q-bead-dot q-bead-dot--gold q-bead-dot--large" aria-hidden="true"></span>
@@ -783,12 +713,12 @@ a{color:inherit;}
     <span class="q-divider-line"></span>
   </div>
 
-  <div class="q-block reveal" id="name">
+  <div class="q-block" id="name">
     <h3 data-i18n="name_h">About the name</h3>
-    <div class="q-hijra-route reveal" aria-hidden="true">
+    <div class="q-hijra-route" aria-hidden="true">
       <svg class="q-hijra-svg" viewBox="0 0 400 60">
-        <path class="q-hijra-path" d="M30 30 L200 30" stroke="rgba(82,183,136,0.4)" stroke-width="2" fill="none"/>
-        <path class="q-hijra-path" d="M200 30 L370 30" stroke="rgba(82,183,136,0.4)" stroke-width="2" fill="none"/>
+        <path class="q-hijra-path" d="M30 30 L200 30" stroke="rgba(235,189,87,0.4)" stroke-width="2" fill="none"/>
+        <path class="q-hijra-path" d="M200 30 L370 30" stroke="rgba(235,189,87,0.4)" stroke-width="2" fill="none"/>
         <circle cx="30" cy="30" r="6" fill="var(--q-mid)"/>
         <text x="30" y="52" text-anchor="middle" class="q-hijra-label">Makkah</text>
         <circle class="q-hijra-quba" cx="200" cy="30" r="9" fill="var(--q-gold)"/>
@@ -808,38 +738,20 @@ a{color:inherit;}
     <span class="q-divider-line"></span>
   </div>
 
-  <div class="q-block reveal" id="inside">
+  <div class="q-block" id="inside">
     <h3 data-i18n="inside_h">Everything inside</h3>
     <div class="q-feature-grid">
       <div class="q-fcard">
         <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
         <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-        <h4 data-i18n="c_times_h">Today's prayer times</h4>
-        <p data-i18n="c_times_p">The five prayers for today, calculated from your current location, with a gentle <span class='q-kw'>countdown</span> to the next. Fajr through Isha, in your local time.</p>
-      </div>
-      <div class="q-fcard">
-        <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
-        <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
-        <h4 data-i18n="c_adhan_h">Adhan, prayer by prayer</h4>
-        <p data-i18n="c_adhan_p">A dedicated <span class='q-kw'>Adhan alert</span> for each of the five prayers, with Fajr carrying its own recording, tathwīb included. Choose Adhan, a silent notification, or off, <span class='q-kw'>per prayer or all at once</span>.</p>
-      </div>
-      <div class="q-fcard">
-        <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
-        <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
-        <h4 data-i18n="c_quran_h">The full Qur'an, read or recited</h4>
-        <p data-i18n="c_quran_p">All 114 <span class='q-kw'>surahs</span>, every ayah, with your choice of <span class='q-kw'>10 reciters</span> and <span class='q-kw'>10 translation editions</span> across nine languages. Download for offline reading and listening, set a sleep timer, and pick up lock-screen playback right where you left off.</p>
-      </div>
-      <div class="q-fcard">
-        <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14l-4-2-4 2-4-2-4 2z"/><path d="M8 8h8M8 12h6"/></svg></div>
-        <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14l-4-2-4 2-4-2-4 2z"/><path d="M8 8h8M8 12h6"/></svg></div>
-        <h4 data-i18n="c_lib_h">A reference library, not a starter pack</h4>
-        <p data-i18n="c_lib_p">A curated <span class='q-kw'>Short Surahs</span> shortcut opens straight into the full Qur'an reader, with an &ldquo;About this sūrah&rdquo; note for all 114 sūrahs. Alongside it sit 90 <span class='q-kw'>du'as</span> (the Qur'anic ones with recitation audio) and the post-prayer, morning and evening <span class='q-kw'>adhkar</span>. Then the parts you keep coming back to: the <span class='q-kw'>99 Names</span>, <span class='q-kw'>1,200+ hadith</span> beginning with an-Nawawi's Forty, the <span class='q-kw'>Prophets</span> and a <span class='q-kw'>Seerah timeline</span>, <span class='q-kw'>women in Islam</span>, and 54 topics of <span class='q-kw'>madhhab difference</span> shown side by side, with the four imams behind them. And the rest of life: <span class='q-kw'>purification</span>, <span class='q-kw'>fasting</span>, <span class='q-kw'>Ramadan</span> and <span class='q-kw'>Ḥajj</span> guides, focus in prayer, everyday <span class='q-kw'>Sunnah</span>, money and work, marriage and family, <span class='q-kw'>children</span>, dress, health, <span class='q-kw'>belief and doubt</span>, <span class='q-kw'>the afterlife</span>, and answers for the situations salah doesn't cover in a single line. Travel, illness, missed prayers. A 250-question self-test, a 166-term glossary and twelve guided reading paths help it stay with you.</p>
+        <h4 data-i18n="c_times_h">Prayer times and adhan</h4>
+        <p data-i18n="c_times_p">Today's five prayers, worked out from where you are, with a <span class='q-kw'>countdown</span> to the next. Choose a full <span class='q-kw'>Adhan</span>, a silent notice or nothing, for each prayer or all at once; Fajr has its own recording. A <span class='q-kw'>home screen widget</span> shows the next prayer without opening the app, in the Android app now and on iPhone with the App Store release.</p>
       </div>
       <div class="q-fcard">
         <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l14 9-14 9V3z"/></svg></div>
         <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l14 9-14 9V3z"/></svg></div>
-        <h4 data-i18n="c_guided_h">Pray along, step by step</h4>
-        <p data-i18n="c_guided_p">A full-screen <span class='q-kw'>guided mode</span> walks you through a whole prayer one move at a time, so the first time you stand to pray, you're never guessing what comes next. Every du'a and sūrah a step mentions is a tap away, with recitation audio for the Qur'an.</p>
+        <h4 data-i18n="c_guided_h">Learn to pray, then pray along</h4>
+        <p data-i18n="c_guided_p">Each of the five prayers laid out as it is performed: the rak'ahs, what to say and when. A four-step <span class='q-kw'>Learn to Pray</span> track takes complete beginners from wudu to their first prayer and never locks a step. When you are ready, <span class='q-kw'>guided mode</span> walks you through a whole prayer one move at a time, with every du'a and sūrah a tap away.</p>
       </div>
       <div class="q-fcard">
         <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6M5 9c0 4 3 7 7 7s7-3 7-7M8 22h8"/></svg></div>
@@ -848,10 +760,16 @@ a{color:inherit;}
         <p data-i18n="c_wudu_p">Every step of <span class='q-kw'>ablution</span> in order, with a progress tracker showing what's fard and what's sunnah. Then <span class='q-kw'>log each prayer</span> as you complete it, and tap back to any day in the past week to record missed prayers.</p>
       </div>
       <div class="q-fcard">
-        <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
-        <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
-        <h4 data-i18n="c_how_h">How to pray, prayer by prayer</h4>
-        <p data-i18n="c_how_p">Each of the five daily prayers shown exactly as it's performed: rak'ahs, what to say, and when to say it. No prior knowledge assumed.</p>
+        <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <h4 data-i18n="c_quran_h">The full Qur'an, read or recited</h4>
+        <p data-i18n="c_quran_p">All 114 <span class='q-kw'>surahs</span>, every ayah, with your choice of <span class='q-kw'>10 reciters</span> and <span class='q-kw'>10 translation editions</span> across nine languages. Download for offline reading and listening, set a sleep timer, and pick up lock-screen playback right where you left off. Quba's own screens are in English for now; the reader's translations cover English, Urdu, Indonesian, Bengali, Turkish, French, Spanish, German and Russian.</p>
+      </div>
+      <div class="q-fcard">
+        <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14l-4-2-4 2-4-2-4 2z"/><path d="M8 8h8M8 12h6"/></svg></div>
+        <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14l-4-2-4 2-4-2-4 2z"/><path d="M8 8h8M8 12h6"/></svg></div>
+        <h4 data-i18n="c_lib_h">A reference library, not a starter pack</h4>
+        <p data-i18n="c_lib_p">90 <span class='q-kw'>du'as</span> (the Qur'anic ones with recitation audio) and the post-prayer, morning and evening <span class='q-kw'>adhkar</span>. Then the parts you keep coming back to: the <span class='q-kw'>99 Names</span>, <span class='q-kw'>1,200+ hadith</span> beginning with an-Nawawi's Forty, the <span class='q-kw'>Prophets</span> and a <span class='q-kw'>Seerah timeline</span>, <span class='q-kw'>women in Islam</span>, and 54 topics of <span class='q-kw'>madhhab difference</span> shown side by side, with the four imams behind them. And the rest of life: <span class='q-kw'>purification</span>, <span class='q-kw'>fasting</span>, <span class='q-kw'>Ramadan</span> and <span class='q-kw'>Ḥajj</span> guides, focus in prayer, everyday <span class='q-kw'>Sunnah</span>, money and work, marriage and family, <span class='q-kw'>children</span>, dress, health, <span class='q-kw'>belief and doubt</span>, <span class='q-kw'>the afterlife</span>, and answers for the situations salah doesn't cover in a single line. Travel, illness, missed prayers. A 250-question self-test, a 166-term glossary and twelve guided reading paths help it stay with you.</p>
       </div>
       <div class="q-fcard">
         <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7c-2-2-5-3-8-3v13c3 0 6 1 8 3V7z"/><path d="M12 7c2-2 5-3 8-3v13c-3 0-6 1-8 3V7z"/></svg></div>
@@ -862,26 +780,8 @@ a{color:inherit;}
       <div class="q-fcard">
         <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div>
         <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div>
-        <h4 data-i18n="c_qibla_h">Live Qibla compass</h4>
-        <p data-i18n="c_qibla_p">A real-time <span class='q-kw'>compass</span> that points to the Kaaba from wherever you stand, calibrated to your device heading and current location.</p>
-      </div>
-      <div class="q-fcard">
-        <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5-7-11a7 7 0 0 1 14 0c0 6-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-        <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5-7-11a7 7 0 0 1 14 0c0 6-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-        <h4 data-i18n="c_mosques_h">Nearest mosques</h4>
-        <p data-i18n="c_mosques_p">Nearby <span class='q-kw'>masjids</span> within a search radius you control, sorted by distance. Tap any one to open directions straight in Google Maps.</p>
-      </div>
-      <div class="q-fcard">
-        <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/><path d="M7 17h4M15 17h2"/></svg></div>
-        <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/><path d="M7 17h4M15 17h2"/></svg></div>
-        <h4 data-i18n="c_widget_h">On your home screen</h4>
-        <p data-i18n="c_widget_p">Add a Quba <span class='q-kw'>widget</span> and see the next prayer and today's times without opening the app. Several sizes, worked out on your phone. In the Android app now, and in the iPhone app once it reaches the App Store.</p>
-      </div>
-      <div class="q-fcard">
-        <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.8a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/><path d="M3 3l18 18"/></svg></div>
-        <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.8a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/><path d="M3 3l18 18"/></svg></div>
-        <h4 data-i18n="c_offline_h">Works with no signal</h4>
-        <p data-i18n="c_offline_p">After the first open, the whole app is on your device: <span class='q-kw'>prayer times</span>, the compass, guided prayers, the library and your trackers all work in <span class='q-kw'>airplane mode</span>. Finding mosques, the weather, and Qur'an audio you have not downloaded still need a connection.</p>
+        <h4 data-i18n="c_qibla_h">Qibla and nearby mosques</h4>
+        <p data-i18n="c_qibla_p">A live <span class='q-kw'>compass</span> that points to the Kaaba from wherever you stand, using your phone's heading and location. Nearby <span class='q-kw'>masjids</span> are listed by distance within a radius you set, and one tap opens directions in Google Maps.</p>
       </div>
       <div class="q-fcard">
         <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="16" cy="12" r="2" fill="currentColor"/><circle cx="8" cy="18" r="2" fill="currentColor"/></svg></div>
@@ -890,22 +790,16 @@ a{color:inherit;}
         <p data-i18n="c_madhab_p">Choose <span class='q-kw'>Hanafi, Shafi'i, Maliki, or Hanbali</span> and your prayer times, Sunnah toggles, and Post-Prayer Adhkar all follow. Set it per prayer or all at once, with beginner-friendly notes for common conditions and rulings. The app prays the way you pray.</p>
       </div>
       <div class="q-fcard">
-        <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 6 3.8 9S14.5 18.3 12 21M12 3C9.5 5.7 8.2 9 8.2 12S9.5 18.3 12 21"/></svg></div>
-        <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 6 3.8 9S14.5 18.3 12 21M12 3C9.5 5.7 8.2 9 8.2 12S9.5 18.3 12 21"/></svg></div>
-        <h4 data-i18n="c_lang_h">The Qur'an in nine languages</h4>
-        <p data-i18n="c_lang_p">Quba's own screens are in <span class='q-kw'>English</span> for now. The Qur'an reader carries translations in <span class='q-kw'>nine languages</span>: English, Urdu, Indonesian, Bengali, Turkish, French, Spanish, German and Russian, each edition named.</p>
-      </div>
-      <div class="q-fcard">
         <div class="q-fcard-bg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg></div>
         <div class="q-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg></div>
-        <h4 data-i18n="c_zakat_h">Zakat, ingredients &amp; learn to pray</h4>
-        <p data-i18n="c_zakat_p">A simple <span class='q-kw'>Zakat calculator</span> for when it is time to give, an <span class='q-kw'>ingredients reference</span> that explains common additives and E-numbers with a <span class='q-kw'>barcode scan</span> to pull up a product's list, and a four-step <span class='q-kw'>Learn to Pray</span> track for complete beginners. Same as everything else: no accounts, no sign-up, just open and use.</p>
+        <h4 data-i18n="c_zakat_h">Zakat and ingredients</h4>
+        <p data-i18n="c_zakat_p">A simple <span class='q-kw'>Zakat calculator</span> for when it is time to give, and an <span class='q-kw'>ingredients reference</span> that explains common additives and E-numbers, with a <span class='q-kw'>barcode scan</span> to pull up a product's list.</p>
       </div>
     </div>
   </div>
 
   <!-- SOURCES -->
-  <div class="q-block reveal" id="sources">
+  <div class="q-block" id="sources">
     <h3 data-i18n="src_h">Where the answers come from</h3>
     <p data-i18n="src_intro">Religious content is easy to get wrong and hard to check. These are the standards Quba holds itself to. They are part of why it took as long to build as it did.</p>
     <div class="q-principles-grid">
@@ -933,7 +827,7 @@ a{color:inherit;}
     <p class="q-source-close" data-i18n="src_close">Quba is a reference, not a mufti. For anything that matters, ask someone qualified.</p>
   </div>
 
-  <div class="q-block reveal" id="numbers">
+  <div class="q-block" id="numbers">
     <h3 data-i18n="num_h">By the numbers</h3>
     <p data-i18n="num_intro">Built over evenings, long nights and weekends, with no funding, no team and no set deadline. Here is what that added up to.</p>
 
@@ -947,10 +841,6 @@ a{color:inherit;}
         <div class="q-stat-l" data-i18n="num_commits">commits</div>
       </div>
       <div class="q-stat">
-        <div class="q-stat-n">$0</div>
-        <div class="q-stat-l" data-i18n="num_price">to download, now and later</div>
-      </div>
-      <div class="q-stat">
         <div class="q-stat-n">0</div>
         <div class="q-stat-l" data-i18n="num_zero">accounts, ads or personal data collected</div>
       </div>
@@ -960,55 +850,41 @@ a{color:inherit;}
     <p class="q-feature-intro" data-i18n="feat_intro">Multiple things built to use, not just to read.</p>
     <div class="q-feature-grid">
       <div class="q-feature-chip">
-        <div class="q-feature-ic">🔥</div>
+        <div class="q-feature-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M9 15l2 2 4-4"/></svg></div>
         <div class="q-feature-tx">
           <strong data-i18n="feat_1_h">Track your streak</strong>
           <span data-i18n="feat_1_p">A daily prayer log with a swipeable week, consistency shown for each prayer, and made-up (qadā) prayers counted separately.</span>
         </div>
       </div>
       <div class="q-feature-chip">
-        <div class="q-feature-ic">🧠</div>
+        <div class="q-feature-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5z"/></svg></div>
         <div class="q-feature-tx">
           <strong data-i18n="feat_2_h">Memorize the 99 Names</strong>
           <span data-i18n="feat_2_p">Hide the meaning, reveal it when you're ready, and watch your count climb.</span>
         </div>
       </div>
       <div class="q-feature-chip">
-        <div class="q-feature-ic">🎯</div>
+        <div class="q-feature-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17v.01"/></svg></div>
         <div class="q-feature-tx">
           <strong data-i18n="feat_3_h">Quiz yourself</strong>
           <span data-i18n="feat_3_p">250 questions across tajwīd, Qur'an history, the Prophets and more, with spaced repetition.</span>
         </div>
       </div>
       <div class="q-feature-chip">
-        <div class="q-feature-ic">📿</div>
+        <div class="q-feature-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="6" cy="9" r="2"/><circle cx="18" cy="9" r="2"/><circle cx="7.5" cy="16" r="2"/><circle cx="16.5" cy="16" r="2"/></svg></div>
         <div class="q-feature-tx">
           <strong data-i18n="feat_4_h">Auto-count your dhikr</strong>
           <span data-i18n="feat_4_p">Tap mode or auto mode, with a small buzz at every milestone.</span>
         </div>
       </div>
       <div class="q-feature-chip">
-        <div class="q-feature-ic">🎧</div>
-        <div class="q-feature-tx">
-          <strong data-i18n="feat_5_h">Take the Qur'an offline</strong>
-          <span data-i18n="feat_5_p">10 reciters, 10 translations, and a resume point that remembers where you left off.</span>
-        </div>
-      </div>
-      <div class="q-feature-chip">
-        <div class="q-feature-ic">🌱</div>
-        <div class="q-feature-tx">
-          <strong data-i18n="feat_6_h">Learn to pray from zero</strong>
-          <span data-i18n="feat_6_p">A 4-step track for complete beginners that never locks a step behind you.</span>
-        </div>
-      </div>
-    </div>
-      <div class="q-feature-chip">
-        <div class="q-feature-ic">🌙</div>
+        <div class="q-feature-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></div>
         <div class="q-feature-tx">
           <strong data-i18n="feat_7_h">Keep count of your fasts</strong>
           <span data-i18n="feat_7_p">Log Ramadan, make-up and voluntary fasts by Hijri date, with a running count of the make-up fasts still owed.</span>
         </div>
       </div>
+    </div>
 
     <h4 class="q-stats-sub" data-i18n="num_s2">The Sunnah</h4>
     <div class="q-counts">
@@ -1038,12 +914,10 @@ a{color:inherit;}
     <div class="q-counts">
       <ul>
         <li data-i18n="num_x1"><b>44</b> library pages across <b>7</b> sections</li>
-        <li data-i18n="num_x8"><b>0</b> bytes of your prayer log or settings sent anywhere &amp; <b>0</b> plans to ever charge for any of it</li>
       </ul>
       <p class="q-more-line" data-i18n="num_more_all">...and hundreds more answers, on marriage, children, money, grief, belief and doubt, minority life and everything in between.</p>
     </div>
 
-    <p class="q-stats-note" data-i18n="num_close">The numbers that matter most: your prayer log, settings and progress never leave your device, and there are zero plans to ever charge for any of it. Everything else is just how long it took.</p>
   </div>
 
   <div class="q-divider" aria-hidden="true">
@@ -1053,19 +927,19 @@ a{color:inherit;}
   </div>
 
   <!-- REAL APP -->
-  <div class="q-block reveal">
+  <div class="q-block">
     <div class="q-realapp">
       <div class="q-realapp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
       <div>
         <h4 data-i18n="real_h">On your phone, or in any browser</h4>
-        <p data-i18n="real_p">On Android, install Quba from Google Play and it lives on your phone like any other app, widgets and adhan alerts included. The iPhone app is on its way to the App Store; until then, open <strong>quba.falqenview.com</strong> in Safari and add it to your home screen. On a computer, any browser works. It is the same Quba everywhere, always up to date.</p>
+        <p data-i18n="real_p">On Android, install Quba from Google Play and it lives on your phone like any other app, widgets and adhan alerts included. The iPhone app is on its way to the App Store; until then, open <strong>quba.falqenview.com</strong> in Safari and add it to your home screen. On a computer, any browser works. After the first open it needs no signal: prayer times, the compass, guided prayers, the library and your trackers all work in airplane mode. Finding mosques, the weather and Qur'an audio you have not downloaded still need a connection.</p>
         <div class="q-realapp-gp"><a class="q-gp" href="https://play.google.com/store/apps/details?id=com.falqenview.quba" target="_blank" rel="noopener noreferrer" aria-label="Get Quba on Google Play"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="646" height="250" loading="lazy" decoding="async"></a></div>
       </div>
     </div>
   </div>
 
   <!-- CLOSING -->
-  <div class="q-door q-door-fadein" id="door">
+  <div class="q-door" id="door">
     <div class="q-door-bg-img" aria-hidden="true"></div>
     <div class="q-door-veil" aria-hidden="true"></div>
     <h3>The door is open</h3>
@@ -1089,7 +963,7 @@ a{color:inherit;}
       </div>
     </div>
     <div class="q-cta-row">
-      <a href="https://quba.falqenview.com/" class="q-cta"><span data-i18n="cta">Open Quba, it's free</span> <span aria-hidden="true">→</span></a>
+      <a href="https://quba.falqenview.com/" class="q-cta"><span data-i18n="cta">Open Quba</span></a>
       <a class="q-gp" href="https://play.google.com/store/apps/details?id=com.falqenview.quba" target="_blank" rel="noopener noreferrer" aria-label="Get Quba on Google Play"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="646" height="250" loading="lazy" decoding="async"></a>
     </div>
     <p class="q-door-salaam">وعليكم السلام</p>
@@ -1103,199 +977,38 @@ a{color:inherit;}
 <script src="/assets/components.js"></script>
 
 <script>
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e, i) { if (e.isIntersecting) { setTimeout(function () { e.target.classList.add('visible'); }, i * 60); io.unobserve(e.target); } });
-  }, { threshold: 0.06 });
-  document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  /* The Hijra line draws once when it scrolls into view. */
+  (function () {
+    var route = document.querySelector('.q-hijra-route');
+    if (!route || !('IntersectionObserver' in window)) { if (route) route.classList.add('visible'); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { route.classList.add('visible'); io.disconnect(); } });
+    }, { threshold: 0.3 });
+    io.observe(route);
+  })();
 
-  /* ---------- Quba language toggle (EN / BN / AR) ---------- */
-  var I18N = {
-    en: {
-      rail_see: "See it",
-      free_h_short: "Free, always",
-      hero_h1: "Every prayer<br><em>begins somewhere.</em>",
-      hero_tag: "A quiet place to learn, to check what you need, and to return to. Whether this is your first prayer or one of many, it is here. Free. No account. No conditions.",
-      pill_times: "Prayer times &amp; tracker",
-      pill_mosques: "Nearest mosques &amp; compass",
-      pill_qibla: "Qibla compass",
-      pill_wudu: "Wudu guide &amp; tracker",
-      pill_tasbih: "Tasbih counter",
-      pill_faq: "Beginner FAQ",
-      pill_all: "Accessibility-first",
-      pill_all_t: "Built to WCAG 2.1 AA",
-      play_new: "New",
-      play_k: "Now on <em>Google Play</em>",
-      play_sub: "Free for Android, available worldwide.",
-      play_scan: "Scan with your phone",
-      free_h: "Yours, without asking anything back.",
-      free_p: "Quba was built as a gift and it will stay that way. No ads, no account, no tracking, nothing asked of you. Whether you open it in a browser or add it to your home screen, it is the same app, always up to date, always there. If it helps you, that is the whole point.",
-      why_h: "Why this exists",
-      why_p0: "Quba started the way most things worth building start: scribbled out on the back of a napkin. A single page. Today's prayer times and the short surahs to recite before you stood to pray. No account. No cost. No noise. Just what you needed.",
-      why_p1: "It grew because answers with their sources attached were hard to find. Every time something proved difficult to look up and trust, that became the next thing to build.",
-      why_p2: "It starts there. It doesn't stop there.",
-      why_p3: "It walks you through each of the five daily prayers: what to say, when to say it, how many rak'ahs, and what every word means in plain language. No prior knowledge needed.",
-      why_p4: "And if you have prayed your whole life, it is still for you. What started as a walkthrough grew into a full reference: <span class=\'q-chip\'>Adhkar</span><span class=\'q-chip\'>Du\u02bcas</span><span class=\'q-chip\'>99 Names</span><span class=\'q-chip\'>1,200+ Hadith</span><span class=\'q-chip\'>The Prophets</span><span class=\'q-chip\'>Seerah</span><span class=\'q-chip\'>Fasting</span><span class=\'q-chip\'>Purification</span><span class=\'q-chip\'>Zakat</span><span class=\'q-chip\'>Madhhab Differences</span>. It grew because every time an answer proved hard to find with a source attached, that became the next thing to build. Every claim carries its citation. Every ruling names its source.",
-      why_p5: "Quba was built for the Ummah and for everyone finding their way toward it. For the person taking their first prayer. For the person returning after time away, looking for mercy and a way back. For the person asking honest questions and wanting honest answers. It remains free because that is how it was meant to be offered. If it helps you even once, even one prayer, that is why it exists.",
-      name_h: "About the name",
-      name_p1: "In 622 CE, during the Hijra from Mecca to Medina, Prophet Muhammad ﷺ arrived at a small settlement called Quba. Before continuing into the city, he laid the foundation of the first mosque in Islam. The companions built it with him.",
-      name_p2: "After settling in Medina, the Prophet ﷺ returned to Masjid Quba every Saturday to pray. He said that whoever comes to it in a state of purity and prays there receives a reward equal to that of Umrah. Masjid Quba still stands in Medina today.",
-      name_p3: "This app carries that name simply out of love for what that place represents. Nothing more.",
-      inside_h: "Everything inside",
-      c_times_h: "Today's prayer times",
-      c_times_p: "The five prayers for today, calculated from your current location, with a gentle <span class='q-kw'>countdown</span> to the next. Fajr through Isha, in your local time.",
-      c_adhan_h: "Adhan, prayer by prayer",
-      c_adhan_p: "A dedicated <span class='q-kw'>Adhan alert</span> for each of the five prayers, with Fajr carrying its own recording, tathwīb included. Choose Adhan, a silent notification, or off, <span class='q-kw'>per prayer or all at once</span>.",
-      c_how_h: "How to pray, prayer by prayer",
-      c_how_p: "Each of the five daily prayers shown exactly as it's performed: rak'ahs, what to say, and when to say it. No prior knowledge assumed.",
-      c_quran_h: "The full Qur'an, read or recited",
-      c_quran_p: "All 114 <span class='q-kw'>surahs</span>, every ayah, with your choice of <span class='q-kw'>10 reciters</span> and <span class='q-kw'>10 translation editions</span> across nine languages. Download for offline reading and listening, set a sleep timer, and pick up lock-screen playback right where you left off.",
-      c_guided_h: "Pray along, step by step",
-      c_guided_p: "A full-screen <span class='q-kw'>guided mode</span> walks you through a whole prayer one move at a time, so the first time you stand to pray, you're never guessing what comes next. Every du'a and sūrah a step mentions is a tap away, with recitation audio for the Qur'an.",
-      c_wudu_h: "Wudu &amp; prayer tracking",
-      c_wudu_p: "Every step of <span class='q-kw'>ablution</span> in order, with a progress tracker showing what's fard and what's sunnah. Then <span class='q-kw'>log each prayer</span> as you complete it, and tap back to any day in the past week to record missed prayers.",
-      c_lib_h: "A reference library, not a starter pack",
-      c_lib_p: "A curated <span class='q-kw'>Short Surahs</span> shortcut opens straight into the full Qur'an reader, with an “About this sūrah” note for all 114 sūrahs. Alongside it sit 90 <span class='q-kw'>du'as</span> (the Qur'anic ones with recitation audio) and the post-prayer, morning and evening <span class='q-kw'>adhkar</span>. Then the parts you keep coming back to: the <span class='q-kw'>99 Names</span>, <span class='q-kw'>1,200+ hadith</span> beginning with an-Nawawi's Forty, the <span class='q-kw'>Prophets</span> and a <span class='q-kw'>Seerah timeline</span>, <span class='q-kw'>women in Islam</span>, and 54 topics of <span class='q-kw'>madhhab difference</span> shown side by side, with the four imams behind them. And the rest of life: <span class='q-kw'>purification</span>, <span class='q-kw'>fasting</span>, <span class='q-kw'>Ramadan</span> and <span class='q-kw'>Ḥajj</span> guides, focus in prayer, everyday <span class='q-kw'>Sunnah</span>, money and work, marriage and family, <span class='q-kw'>children</span>, dress, health, <span class='q-kw'>belief and doubt</span>, <span class='q-kw'>the afterlife</span>, and answers for the situations salah doesn't cover in a single line. Travel, illness, missed prayers. A 250-question self-test, a 166-term glossary and twelve guided reading paths help it stay with you.",
-      c_arabic_h: "Learn to read the script itself",
-      c_arabic_p: "All 28 <span class='q-kw'>Arabic letters</span> with their joined forms, the short and long vowel marks, and three words built letter by letter. For reading the Qur'an's own script, not just hearing it recited.",
-      c_qibla_h: "Live Qibla compass",
-      c_qibla_p: "A real-time <span class='q-kw'>compass</span> that points to the Kaaba from wherever you stand, calibrated to your device heading and current location.",
-      c_mosques_h: "Nearest mosques",
-      c_mosques_p: "Nearby <span class='q-kw'>masjids</span> within a search radius you control, sorted by distance. Tap any one to open directions straight in Google Maps.",
-      c_madhab_h: "Your madhab, your settings",
-      c_madhab_p: "Choose <span class='q-kw'>Hanafi, Shafi'i, Maliki, or Hanbali</span> and your prayer times, Sunnah toggles, and Post-Prayer Adhkar all follow. Set it per prayer or all at once, with beginner-friendly notes for common conditions and rulings. The app prays the way you pray.",
-      c_lang_h: "The Qur'an in nine languages",
-      c_lang_p: "Quba's own screens are in <span class='q-kw'>English</span> for now. The Qur'an reader carries translations in <span class='q-kw'>nine languages</span>: English, Urdu, Indonesian, Bengali, Turkish, French, Spanish, German and Russian, each edition named.",
-      c_zakat_h: "Zakat, ingredients &amp; learn to pray",
-      c_zakat_p: "A simple <span class='q-kw'>Zakat calculator</span> for when it is time to give, an <span class='q-kw'>ingredients reference</span> that explains common additives and E-numbers with a <span class='q-kw'>barcode scan</span> to pull up a product's list, and a four-step <span class='q-kw'>Learn to Pray</span> track for complete beginners. Same as everything else: no accounts, no sign-up, just open and use.",
-      pill_library: "Sourced reference library",
-      src_h: "Where the answers come from",
-      src_intro: "Religious content is easy to get wrong and hard to check. These are the standards Quba holds itself to. They are part of why it took as long to build as it did.",
-      src_1: "<strong>Claims are traceable.</strong> Anything presented as Qur'an or hadith carries its reference, so you can verify it yourself rather than take our word for it.",
-      src_2: "<strong>Disagreement is shown, not hidden.</strong> Where a narration's grading is disputed, it says so. Where a position is a minority one, it is labelled as one.",
-      src_3: "<strong>No school is smuggled in as &quot;the&quot; answer.</strong> Where the madhhabs differ, they are presented side by side and left that way.",
-      src_4: "<strong>Culture is not dressed up as ruling.</strong> Common practice and established ruling are two different things, and Quba does not blur them.",
-      src_5: "<strong>It will not give a verdict it has no right to give.</strong> The barcode scanner will never tell you a product is halal or haram. It shows you what is in it and what those ingredients are. The ruling is not an app\'s to issue.",
-      src_close: "Quba is a reference, not a mufti. For anything that matters, ask someone qualified.",
-      real_h: "On your phone, or in any browser",
-      real_p: "On Android, install Quba from Google Play and it lives on your phone like any other app, widgets and adhan alerts included. The iPhone app is on its way to the App Store; until then, open <strong>quba.falqenview.com</strong> in Safari and add it to your home screen. On a computer, any browser works. It is the same Quba everywhere, always up to date.",
-      cta: "Open Quba"
-    },
-    bn: {
-      hero_h1: "প্রথম ধাপটাই সবচেয়ে কঠিন।<br><em>আমরা সেটা সহজ করে দিয়েছি।</em>",
-      hero_tag: "পাঁচ ওয়াক্ত নামাজের জন্য একটি সহজ, নতুনদের উপযোগী গাইড, আর যেখানেই থাকুন কাবার দিকে মুখ ফেরানোর জন্য একটি কম্পাস। আজই নামাজ শুরু করার মতো সহজ, আবার বহুদিন পরেও সঙ্গে থাকার মতো পূর্ণাঙ্গ।",
-      pill_times: "নামাজের সময় ও ট্র্যাকার",
-      pill_mosques: "নিকটবর্তী মসজিদ ও কম্পাস",
-      pill_qibla: "কিবলা কম্পাস",
-      pill_wudu: "অজুর গাইড ও ট্র্যাকার",
-      pill_tasbih: "তাসবিহ কাউন্টার",
-      pill_faq: "নতুনদের প্রশ্নোত্তর",
-      pill_all: "অ্যাক্সেসিবিলিটি-প্রথম",
-      pill_all_t: "WCAG 2.1 AA অনুযায়ী তৈরি",
-      free_h: "সবসময় বিনামূল্যে।",
-      free_p: "নামাজের মৌলিক বিষয় শিখছেন বা আবার শুরু করছেন, এমন যে কারো জন্য একটি ছোট উপহার — বিনামূল্যে দেওয়া হচ্ছে। কোনো বিজ্ঞাপন নেই, অ্যাকাউন্ট নেই, ট্র্যাকিং নেই। পরিষ্কার, আধুনিক এবং সহজে ব্যবহারযোগ্য — ব্রাউজারে খুলুন বা হোম স্ক্রিনে যোগ করুন, Quba সবসময় আপ টু ডেট। কোনো অ্যাপ স্টোর নেই, আপডেটের অপেক্ষাও নেই।",
-      why_h: "কেন এই অ্যাপ",
-      why_p1: "বেশিরভাগ নামাজের অ্যাপ তাদের জন্য তৈরি যারা আগে থেকেই সবকিছু জানেন। লম্বা মেনু, জটিল মাসআলা, ধরে নেওয়া জ্ঞান। এতে নতুন মুসলিম, কম বয়সী শিক্ষার্থী, কিংবা দীর্ঘ বিরতির পর আবার নামাজে ফেরা মানুষদের জন্য কোনো সহজ, স্পষ্ট শুরুর পথ থাকে না।",
-      why_p2: "এই অ্যাপ ঠিক তাদের জন্য।",
-      why_p3: "এটি আপনাকে পাঁচ ওয়াক্ত নামাজের প্রতিটি ধাপে নিয়ে যায় — কী বলতে হবে, কখন বলতে হবে, কয় রাকাত, আর প্রতিটি শব্দের অর্থ সহজ ভাষায়। আগে থেকে কিছু জানা থাকতে হবে না।",
-      why_p4: "আর আপনি যদি সারাজীবন নামাজ পড়ে থাকেন, তবুও এটি আপনার জন্য। দোয়া, নামাজ-পরবর্তী আযকার, মসজিদ খোঁজা, কিবলা কম্পাস, প্রতিদিনের নামাজের সময় — এগুলো আমরা সবাই কাজে লাগাই, যত দিনই নামাজ পড়ি না কেন। নতুনরা এখানে পথ খুঁজে পায়। বাকিরা সবকিছু এক জায়গায় পায়।",
-      name_h: "নামের পেছনের কথা",
-      name_p1: "৬২২ খ্রিষ্টাব্দে হিজরতের সময় — মক্কা থেকে মদিনায় হিজরতের পথে — নবী মুহাম্মদ ﷺ কুবা নামের একটি ছোট জনপদে পৌঁছান। শহরে প্রবেশের আগে তিনি ইসলামের প্রথম মসজিদের ভিত্তি স্থাপন করেন। সাহাবিগণ তাঁর সঙ্গে তা নির্মাণ করেন।",
-      name_p2: "মদিনায় বসতি স্থাপনের পর নবী ﷺ প্রতি শনিবার মসজিদে কুবায় নামাজ পড়তে যেতেন। তিনি বলেছেন, যে ব্যক্তি পবিত্র অবস্থায় এসে সেখানে নামাজ পড়ে, সে উমরাহর সমান সওয়াব পায়। মসজিদে কুবা আজও মদিনায় দাঁড়িয়ে আছে।",
-      name_p3: "এই অ্যাপ সেই নাম বহন করে কেবল সেই স্থান যা ধারণ করে, তার প্রতি ভালোবাসা থেকে। এর বেশি কিছু নয়।",
-      inside_h: "ভেতরে যা আছে",
-      c_times_h: "আজকের নামাজের সময়",
-      c_times_p: "আপনার বর্তমান অবস্থান অনুযায়ী আজকের পাঁচ ওয়াক্ত নামাজ, পরের ওয়াক্তের জন্য একটি সহজ কাউন্টডাউনসহ — ফজর থেকে ইশা, আপনার স্থানীয় সময়ে।",
-      c_how_h: "কীভাবে নামাজ পড়বেন, ওয়াক্ত ধরে ধরে",
-      c_how_p: "পাঁচ ওয়াক্ত নামাজের প্রতিটি ঠিক যেভাবে আদায় করা হয় সেভাবে দেখানো — রাকাত, কী বলতে হবে, আর কখন বলতে হবে। আগে থেকে কিছু জানা লাগবে না।",
-      c_guided_h: "ধাপে ধাপে সঙ্গে নামাজ পড়ুন",
-      c_guided_p: "একটি ফুল-স্ক্রিন গাইডেড মোড আপনাকে পুরো নামাজে এক একটি ধাপে নিয়ে যায়, যাতে প্রথমবার নামাজে দাঁড়িয়ে পরের ধাপ নিয়ে আপনাকে ভাবতে না হয়। প্রতিটি ধাপে উল্লিখিত দোয়া ও সূরা এক টোকায় খোলে, কুরআনের অংশে তিলাওয়াতের অডিওসহ।",
-      c_wudu_h: "অজু ও নামাজ ট্র্যাকিং",
-      c_wudu_p: "অজুর প্রতিটি ধাপ ক্রম অনুযায়ী, কোনটি ফরজ আর কোনটি সুন্নত তা দেখানো একটি অগ্রগতি নির্দেশকসহ। এরপর প্রতিদিনের পাঁচ ওয়াক্ত নামাজ পড়ার পর লগ করুন, আর গত সাত দিনের যেকোনো দিনে ফিরে গিয়ে ছুটে যাওয়া নামাজ রেকর্ড করুন।",
-      c_lib_h: "সূরা, দোয়া, আযকার ও আরও অনেক কিছু",
-      c_lib_p: "সম্পূর্ণ কুরআন রিডারে সরাসরি খোলে এমন ছোট সূরার শর্টকাট, আর ১১৪টি সূরার প্রতিটির জন্য “এই সূরা সম্পর্কে” টীকা। সঙ্গে ৯০টি দোয়া (কুরআনের দোয়াগুলোতে তিলাওয়াতের অডিও) এবং নামাজের পরের, সকাল ও সন্ধ্যার আযকার। এরপর যেসব বিষয়ে বারবার ফিরে আসবেন: ৯৯টি নাম, ১,২০০+ হাদিস (ইমাম নববীর চল্লিশ দিয়ে শুরু), নবীদের কাহিনি, সীরাত সময়রেখা, ইসলামে নারী, এবং ৫৪টি মাযহাবভিত্তিক মতভেদের বিষয়, পাশাপাশি সাজানো, সঙ্গে চার ইমাম। আর জীবনের বাকি অংশ: পবিত্রতা, সিয়াম, রমযান ও হজ্জের নির্দেশিকা, নামাজে মনোযোগ, দৈনন্দিন সুন্নাহ, অর্থ ও কাজ, বিবাহ ও পরিবার, সন্তান, পোশাক, স্বাস্থ্য, বিশ্বাস ও সংশয়, আখিরাত, এবং সফর, অসুস্থতা বা ছুটে যাওয়া নামাজের মতো পরিস্থিতির উত্তর। ২৫০ প্রশ্নের স্ব-পরীক্ষা, ১৬৬টি পরিভাষার অভিধান আর বারোটি নির্দেশিত পাঠপথ সবকিছু মনে রাখতে সাহায্য করে।",
-      c_arabic_h: "আরবি লিপি পড়তে শিখুন",
-      c_arabic_p: "আরবি বর্ণমালার সবগুলো ২৮টি অক্ষর তাদের যুক্ত রূপসহ, সংক্ষিপ্ত ও দীর্ঘ স্বরচিহ্ন, আর অক্ষর ধরে ধরে গড়া তিনটি শব্দ — কেবল তেলাওয়াত শোনা নয়, কুরআনের নিজস্ব লিপি পড়ার জন্য।",
-      c_qibla_h: "লাইভ কিবলা কম্পাস",
-      c_qibla_p: "একটি রিয়েল-টাইম কম্পাস যা আপনি যেখানেই দাঁড়ান, কাবার দিকে নির্দেশ করে — আপনার ডিভাইসের দিক ও বর্তমান অবস্থান অনুযায়ী।",
-      c_mosques_h: "নিকটবর্তী মসজিদ",
-      c_mosques_p: "আপনার নিয়ন্ত্রণ করা অনুসন্ধান পরিসীমার মধ্যে আশেপাশের মসজিদ, দূরত্ব অনুযায়ী সাজানো। যেকোনোটিতে টোকা দিলে সরাসরি Google Maps-এ পথনির্দেশ খুলবে।",
-      c_madhab_h: "আপনার মাযহাব, আপনার সেটিংস",
-      c_madhab_p: "হানাফি, শাফিঈ, মালিকি বা হাম্বলি বেছে নিন, আর সেই অনুযায়ী নামাজের সময় চলবে। প্রতিটি নামাজের জন্য আলাদা করে বা একসঙ্গে সুন্নত গাইর মুআক্কাদা (Sunnah Ghair Mu'akkadah, SGM) ও নামাজের পরের আযকার (Post-Prayer Adhkar, PPA) চালু বা বন্ধ করুন, সিস্টেম, ডার্ক বা লাইট থিম বেছে নিন, আর সাধারণ শর্ত ও মাসআলা নিয়ে নতুনদের উপযোগী নোটে ভরসা রাখুন। অ্যাপ আপনি যেভাবে নামাজ পড়েন সেভাবেই চলে।",
-      c_lang_h: "নয়টি ভাষায় কুরআন",
-      c_lang_p: "কুবার নিজস্ব স্ক্রিন আপাতত ইংরেজিতে। কুরআন রিডারে আছে নয়টি ভাষায় অনুবাদ: ইংরেজি, উর্দু, ইন্দোনেশীয়, বাংলা, তুর্কি, ফরাসি, স্প্যানিশ, জার্মান ও রুশ, প্রতিটি সংস্করণের নামসহ।",
-      c_zakat_h: "যাকাত, শব্দকোষ ও নামাজ শেখা",
-      c_zakat_p: "দান করার সময় হলে একটি সহজ যাকাত ক্যালকুলেটর, অপরিচিত শব্দের জন্য সহজ ভাষায় একটি শব্দকোষ, আর একদম নতুনদের জন্য চার ধাপের নামাজ শেখার একটি ট্র্যাক। বাকি সবকিছুর মতোই — কোনো অ্যাকাউন্ট নেই, সাইন-আপ নেই, শুধু খুলুন আর ব্যবহার করুন।",
-      play_new: "নতুন",
-      play_k: "এখন <em><bdi dir='ltr'>Google Play</bdi></em>-তে",
-      play_sub: "অ্যান্ড্রয়েডের জন্য বিনামূল্যে, বিশ্বজুড়ে পাওয়া যাচ্ছে।",
-      play_scan: "ফোন দিয়ে স্ক্যান করুন",
-      real_h: "<bdi dir='ltr'>Google Play</bdi>-তে, অথবা যেকোনো ব্রাউজারে",
-      real_p: "অ্যান্ড্রয়েডে <bdi dir='ltr'>Google Play</bdi> থেকে কুবা ইনস্টল করুন, এটি অন্য যেকোনো অ্যাপের মতোই আপনার ফোনে থাকবে। আইফোন বা কম্পিউটারে যেকোনো ব্রাউজারে <strong><bdi dir='ltr'>quba.falqenview.com</bdi></strong> খুলুন, অথবা হোম স্ক্রিনে যোগ করুন। সব জায়গায় একই কুবা: সবসময় হালনাগাদ, আর আপনার সেটিংস সংরক্ষিত থাকে।",
-      cta: "কুবা খুলুন"
-    },
-    ar: {
-      hero_h1: "الخطوة الأولى هي الأصعب.<br><em>وقد جعلناها أيسر.</em>",
-      hero_tag: "دليلٌ ميسَّرٌ ولطيفٌ للمبتدئين إلى الصلوات الخمس، وبوصلةٌ تدلّك على القبلة أينما كنت. بسيطٌ بما يكفي لتبدأ الصلاة اليوم، ورفيقٌ يبقى معك بعد ذلك بزمن طويل.",
-      pill_times: "مواقيت الصلاة ومتابعتها",
-      pill_mosques: "أقرب المساجد والبوصلة",
-      pill_qibla: "بوصلة القبلة",
-      pill_wudu: "دليل الوضوء ومتابعته",
-      pill_tasbih: "عدّاد التسبيح",
-      pill_faq: "أسئلة المبتدئين",
-      pill_all: "إتاحةٌ أولًا",
-      pill_all_t: "مبنيٌّ وفق WCAG 2.1 AA",
-      free_h: "مجّانيٌّ دائمًا.",
-      free_p: "دليلٌ لطيفٌ وميسَّرٌ للمبتدئين — هديةٌ صغيرةٌ تُقدَّم بسخاء. لا إعلانات، ولا حسابات، ولا تتبّع. واجهةٌ أنيقةٌ وعصريةٌ وسهلة التنقّل — سواء فتحته في المتصفّح أو أضفته إلى شاشتك الرئيسية، قُباء دائمًا محدَّث. لا متجر تطبيقات، ولا انتظار لتحديثات.",
-      why_h: "لماذا وُجد هذا التطبيق",
-      why_p1: "معظم تطبيقات الصلاة مصمَّمة لمن يعرفون ما يفعلون أصلًا. قوائم طويلة، وأحكامٌ مكثّفة، ومعرفةٌ مفترَضة. وهذا يترك المسلمين الجدد، وصغار المتعلّمين، وكلَّ من يعود إلى صلاته بعد انقطاع، بلا بدايةٍ واضحةٍ ولطيفة.",
-      why_p2: "هذا التطبيق لأولئك تحديدًا.",
-      why_p3: "يأخذك خطوةً بخطوة في كلٍّ من الصلوات الخمس — ماذا تقول، ومتى تقوله، وكم ركعة، وماذا تعني كل كلمةٍ بلغةٍ واضحة. دون افتراض معرفةٍ مسبقة.",
-      why_p4: "وإن كنت تصلّي طوال حياتك، فهو لك أيضًا. الأدعية، وأذكار ما بعد الصلاة، والبحث عن المساجد، وبوصلة القبلة، ومواقيت الصلاة اليومية — كلّها أمورٌ نحتاجها جميعًا مهما طال بنا عهد الصلاة. المبتدئ يجد فيه موطئ قدمه، وغيره يجد كل ذلك في مكانٍ واحد.",
-      name_h: "عن الاسم",
-      name_p1: "في عام ٦٢٢ للميلاد، وصل النبي محمد ﷺ في أثناء الهجرة — من مكة إلى المدينة — إلى موضعٍ صغيرٍ يُسمّى قُباء. وقبل أن يدخل المدينة، أرسى أساس أول مسجدٍ في الإسلام. وبناه الصحابة معه.",
-      name_p2: "وبعد استقراره في المدينة، كان النبي ﷺ يأتي مسجد قباء كل سبتٍ ليصلّي فيه. وقال إنّ من تطهّر ثم أتاه فصلّى فيه كان له أجرٌ كأجر عُمرة. وما زال مسجد قباء قائمًا في المدينة إلى اليوم.",
-      name_p3: "يحمل هذا التطبيق ذلك الاسم حبًّا فيما يمثّله ذلك المكان. لا أكثر.",
-      inside_h: "كل ما في الداخل",
-      c_times_h: "مواقيت صلاة اليوم",
-      c_times_p: "صلوات اليوم الخمس، محسوبةً من موقعك الحالي، مع عدٍّ تنازليٍّ لطيفٍ للصلاة التالية — من الفجر إلى العشاء، بتوقيتك المحلي.",
-      c_how_h: "كيف تصلّي، صلاةً صلاة",
-      c_how_p: "كلٌّ من الصلوات الخمس معروضةٌ تمامًا كما تُؤدّى — الركعات، وماذا تقول، ومتى تقوله. دون افتراض معرفةٍ مسبقة.",
-      c_guided_h: "صلِّ معه خطوةً بخطوة",
-      c_guided_p: "وضعٌ إرشاديٌّ بملء الشاشة يأخذك في الصلاة كاملةً حركةً بحركة، حتى لا تتساءل عمّا يأتي بعدُ حين تقوم للصلاة لأول مرة. وكل دعاءٍ وسورةٍ تُذكر في خطوة على بُعد لمسة، مع تلاوةٍ صوتية للقرآن.",
-      c_wudu_h: "الوضوء ومتابعة الصلوات",
-      c_wudu_p: "كل خطوةٍ من الوضوء بترتيبها، مع متتبّعٍ للتقدّم يبيّن ما هو فرضٌ وما هو سنّة. ثم سجِّل كل صلاةٍ من الصلوات الخمس فور أدائها، وعُد إلى أي يومٍ من الأسبوع الماضي لتدوين الصلوات الفائتة.",
-      c_lib_h: "سُوَرٌ وأدعيةٌ وأذكارٌ وأكثر",
-      c_lib_p: "اختصارٌ للسور القصيرة يفتح مباشرةً قارئ القرآن الكامل، مع ملاحظة «عن هذه السورة» لكل سورة من السور المئة والأربع عشرة. وإلى جانبه ٩٠ دعاءً (وللأدعية القرآنية تلاوةٌ صوتية) وأذكار ما بعد الصلاة وأذكار الصباح والمساء. ثم ما ترجع إليه دائمًا: الأسماء الحسنى التسعة والتسعون، وأكثر من ألف ومئتي حديث تبدأ بالأربعين النووية، وقصص الأنبياء وخطًّا زمنيًّا للسيرة، والمرأة في الإسلام، و٥٤ مسألةً من مسائل اختلاف المذاهب معروضةً جنبًا إلى جنب مع الأئمة الأربعة. وبقية الحياة: الطهارة والصيام ورمضان والحج، والخشوع في الصلاة، وسنن الحياة اليومية، والمال والعمل، والزواج والأسرة، والأطفال، واللباس، والصحة، والعقيدة والشك، والآخرة، وإجاباتٌ عن مواقف لا تغطّيها الصلاة في سطرٍ واحد، كالسفر والمرض والصلوات الفائتة. واختبارٌ ذاتي من ٢٥٠ سؤالًا ومعجمٌ من ١٦٦ مصطلحًا واثنا عشر مسارَ قراءةٍ موجَّهًا تُعين على الثبات.",
-      c_arabic_h: "تعلَّم قراءة الرسم نفسه",
-      c_arabic_p: "الحروف العربية الثمانية والعشرون كاملةً بأشكالها المتّصلة، والحركات القصيرة والطويلة، وثلاث كلماتٍ مبنيّةٌ حرفًا حرفًا — لقراءة رسم القرآن نفسه، لا لسماع تلاوته فقط.",
-      c_qibla_h: "بوصلة قبلةٍ حيّة",
-      c_qibla_p: "بوصلةٌ فوريّةٌ تشير إلى الكعبة أينما وقفت — مضبوطةٌ على اتجاه جهازك وموقعك الحالي.",
-      c_mosques_h: "أقرب المساجد",
-      c_mosques_p: "مساجدُ قريبةٌ ضمن نطاق بحثٍ تتحكّم فيه أنت، مرتَّبةً حسب المسافة. المس أيًّا منها لفتح الاتجاهات مباشرةً في خرائط Google.",
-      c_madhab_h: "مذهبك، وإعداداتك",
-      c_madhab_p: "اختر الحنفي أو الشافعي أو المالكي أو الحنبلي، فتتبع مواقيت صلاتك ذلك. فعِّل أو عطِّل سنّة غير المؤكَّدة (Sunnah Ghair Mu'akkadah, SGM) وأذكار ما بعد الصلاة (Post-Prayer Adhkar, PPA) لكل صلاةٍ على حدة أو دفعةً واحدة، واختر سمةً حسب النظام أو داكنةً أو فاتحة، واستعِن بملاحظاتٍ للمبتدئين عن الشروط والأحكام الشائعة. يصلّي التطبيق كما تصلّي أنت.",
-      c_lang_h: "القرآن بتسع لغات",
-      c_lang_p: "شاشات قُباء نفسها بالإنجليزية في الوقت الحالي. أمّا قارئ القرآن ففيه ترجماتٌ بتسع لغات: الإنجليزية والأردية والإندونيسية والبنغالية والتركية والفرنسية والإسبانية والألمانية والروسية، وكل طبعةٍ مسمّاة.",
-      c_zakat_h: "الزكاة والمعجم وتعلّم الصلاة",
-      c_zakat_p: "حاسبة زكاةٍ بسيطة عند حلول وقت العطاء، ومعجمٌ بلغةٍ واضحة للمصطلحات غير المألوفة، ومسارٌ من أربع خطواتٍ لتعلّم الصلاة للمبتدئين تمامًا. كبقية التطبيق — بلا حساباتٍ، وبلا تسجيل، فقط افتح واستخدم.",
-      play_new: "جديد",
-      play_k: "متوفّر الآن على <em><bdi dir='ltr'>Google Play</bdi></em>",
-      play_sub: "مجانيّ لأجهزة أندرويد، ومتاحٌ في أنحاء العالم.",
-      play_scan: "امسح الرمز بهاتفك",
-      real_h: "على <bdi dir='ltr'>Google Play</bdi>، أو في أي متصفّح",
-      real_p: "على أندرويد، ثبّت قُباء من <bdi dir='ltr'>Google Play</bdi> ليبقى على هاتفك كأي تطبيقٍ آخر. وعلى آيفون أو الحاسوب، افتح <strong><bdi dir='ltr'>quba.falqenview.com</bdi></strong> في أي متصفّح، أو أضِفه إلى شاشتك الرئيسية. قُباء واحدٌ في كل مكان: محدَّثٌ دائمًا، وإعداداتك محفوظة.",
-      cta: "افتح قُباء"
-    }
-  };
-
+  /* ---------- Quba language toggle (EN / BN / AR) ----------
+     English is the page itself. Bengali and Arabic live in their own small files
+     and are fetched only when someone hovers or taps that language, so English
+     readers never download them. */
   (function () {
     var btns = document.querySelectorAll('.q-lang-btn');
     var rtlBlocks = ['.q-hero-inner', '.q-free-inner', '.wrap'];
-    function setLang(lang) {
-      var dict = I18N[lang]; if (!dict) return;
+    var cache = {}, wanted = 'en';
+    function load(lang) {
+      if (lang === 'en') return Promise.resolve({});
+      if (!cache[lang]) {
+        cache[lang] = fetch('/assets/quba-i18n/' + lang + '.json?v=1').then(function (r) {
+          if (!r.ok) throw new Error(r.status); return r.json();
+        }).catch(function (err) { delete cache[lang]; throw err; });
+      }
+      return cache[lang];
+    }
+    function apply(lang, dict) {
       document.querySelectorAll('[data-i18n]').forEach(function (el) {
-        var k = el.getAttribute('data-i18n');
-        if (dict[k] != null) el.innerHTML = dict[k];
+        if (el.__qEn == null) el.__qEn = el.innerHTML;
+        var v = (lang !== 'en' && dict[el.getAttribute('data-i18n')] != null) ? dict[el.getAttribute('data-i18n')] : el.__qEn;
+        el.innerHTML = v;
       });
       var rtl = (lang === 'ar');
       document.documentElement.setAttribute('lang', lang);
@@ -1304,11 +1017,23 @@ a{color:inherit;}
           if (rtl) el.setAttribute('dir', 'rtl'); else el.removeAttribute('dir');
         });
       });
-      btns.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-lang') === lang); });
+      btns.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-lang') === lang); b.removeAttribute('aria-busy'); });
       document.dispatchEvent(new CustomEvent('quba:lang', { detail: lang }));
     }
+    function setLang(lang, btn) {
+      wanted = lang;
+      if (btn && lang !== 'en' && !cache[lang]) btn.setAttribute('aria-busy', 'true');
+      load(lang).then(function (dict) { if (wanted === lang) apply(lang, dict); })
+                .catch(function () { if (btn) btn.removeAttribute('aria-busy'); });
+    }
     btns.forEach(function (b) {
-      b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+      var lang = b.getAttribute('data-lang');
+      b.addEventListener('click', function () { setLang(lang, b); });
+      if (lang !== 'en') {
+        ['pointerenter', 'focus', 'touchstart'].forEach(function (ev) {
+          b.addEventListener(ev, function () { load(lang).catch(function () {}); }, { passive: true, once: true });
+        });
+      }
     });
   })();
 
@@ -1368,7 +1093,7 @@ a{color:inherit;}
       }
     }
 
-    // Listen on each pill button — branch inside on whether the click hit the icon
+    // Listen on each pill button, branch inside on whether the click hit the icon
     document.querySelectorAll('.q-lang-btn').forEach(function (btn) {
       var icon = btn.querySelector('.q-audio-icon');
       if (!icon) return;
@@ -1381,7 +1106,7 @@ a{color:inherit;}
           e.stopImmediatePropagation(); // block setLang on the btn listener
           playAudio(icon, lang);
         }
-        // else: normal lang switch — let the existing setLang handler run
+        // else: normal lang switch, let the existing setLang handler run
       });
       icon.addEventListener('keydown', function (e) {
         if (e.key === 'Enter' || e.key === ' ') {
@@ -1393,212 +1118,6 @@ a{color:inherit;}
     });
   })();
 </script>
-<script>
-/* ============ FEATURE RAIN ============ */
-(function(){
-  // Full pool — every label that falls as ambient background rain.
-  var FEATURES=[
-    "Prayer Times","Full Qur\u02bcān","Qibla Compass","Guided Prayer","Wudu Guide",
-    "Prayer Tracker with Qad\u0101","Tasbih (Auto + Tap)","Mosque Finder","99 Names + Memorize Mode","1,200+ Hadith, All Sourced",
-    "Seerah Timeline","The Prophets, Their Stories","4 Madhabs, Compared","Tajwīd Basics","Du\u02bcā Book",
-    "Morning Adhkar","Evening Adhkar","Post-Prayer Adhkar","Fasting Guide","Purification Guide",
-    "Calculate Your Zakat","Learn to Pray","Halal/Haram Foods + Barcode Scanner","Learn the Arabic Letters","Glossary",
-    "Women in Islam","Offline Mode","Lock-Screen Audio","10 Reciters","10 Translations",
-    "Send a Du\u02bcā","12 Guided Paths","Ramadan Companion","New Muslim Guide","Belief & Doubt","Children & Parenting","Dhul-Ḥijjah & ʿĪd","The Four Imams","About Each Sūrah","Death & the Afterlife","Adab & Character",
-    "Tag your favorites","Recently viewed items","Qur'an in 9 Languages","Prayer Beyond the Five","Focus in Prayer","Sunnah in Daily Life","Dress & ʿAwrah","Schools & Branches","After the Prophet ﷺ","166-Term Glossary","250-Question Self-Test",
-    "No Ads","No Account","No Tracking","Quiz Yourself","Revelations"
-  ];
-
-  // Prominent subset — these take fair rotating turns getting the gold
-  // flash-and-scale moment. Every item in this list gets a turn before
-  // any item repeats, so no single word can hog the spotlight.
-  var PROMINENT=[
-    "Full Qur\u02bcān",
-    "Halal/Haram Foods + Barcode Scanner",
-    "Send a Du\u02bcā",
-    "Prayer Tracker with Qad\u0101",
-    "Tasbih (Auto + Tap)",
-    "Quiz Yourself",
-    "Mosque Finder",
-    "99 Names + Memorize Mode",
-    "Offline Mode",
-    "Learn to Pray",
-    "Seerah Timeline",
-    "The Prophets, Their Stories",
-    "Revelations",
-    "Calculate Your Zakat",
-    "1,200+ Hadith, All Sourced",
-    "4 Madhabs, Compared"
-  ];
-
-  var container=document.getElementById('quba-rain');
-  if(!container)return;
-  if(window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-
-  function rand(a,b){return a+Math.random()*(b-a);}
-  function hex(opacity){return 'rgba(82,183,136,'+opacity.toFixed(2)+')';}
-  function shuffle(arr){
-    var a=arr.slice();
-    for(var i=a.length-1;i>0;i--){
-      var j=Math.floor(Math.random()*(i+1));
-      var t=a[i]; a[i]=a[j]; a[j]=t;
-    }
-    return a;
-  }
-
-  // ---------- Flank geometry: keep the entire hero text column clear ----------
-  // The hero's readable content (.q-hero-inner) is capped at 680px and centered.
-  // Rain is only allowed to fall in the open space beside it, so it frames the
-  // headline instead of sitting behind it. On narrow viewports there is no safe
-  // room beside the text at all, so the effect quietly disables itself.
-  var HERO_TEXT_WIDTH=680;
-  var EDGE_MARGIN=18;      // keep clear of the viewport edge (avoids clipping)
-  var TEXT_SAFETY_PAD=28;  // extra breathing room around the text column
-
-  function computeFlanks(){
-    var w=container.offsetWidth;
-    var half=Math.min(HERO_TEXT_WIDTH,w*0.92)/2;
-    var textStart=w/2-half-TEXT_SAFETY_PAD;
-    var textEnd=w/2+half+TEXT_SAFETY_PAD;
-    var leftW=textStart-EDGE_MARGIN;
-    var rightW=w-textEnd-EDGE_MARGIN;
-    return {
-      w:w,
-      left:{from:EDGE_MARGIN,width:leftW},
-      right:{from:textEnd,width:rightW}
-    };
-  }
-
-  var flanks=computeFlanks();
-  var MIN_FLANK=90; // below this, there's no safe room — disable rain entirely
-  if(flanks.left.width<MIN_FLANK || flanks.right.width<MIN_FLANK)return;
-
-  // Two sub-lanes per flank so drops within a side don't all stack on one line.
-  function flankPositionCSS(side){
-    var f=flanks[side];
-    var lane=Math.floor(Math.random()*2);
-    var laneWidth=f.width/2;
-    var laneStart=f.from+lane*laneWidth;
-    var pxFromLeft=laneStart+rand(laneWidth*0.15,laneWidth*0.85);
-    if(side==='left'){
-      var pct=(pxFromLeft/flanks.w)*100;
-      return 'left:'+pct.toFixed(2)+'%';
-    }else{
-      var pctFromRight=((flanks.w-pxFromLeft)/flanks.w)*100;
-      return 'right:'+pctFromRight.toFixed(2)+'%';
-    }
-  }
-
-  // ---------- Ambient background rain: plain, no flash, full pool ----------
-  var ambientActive=[];
-
-  // A label already falling must not be spawned again — two identical words a few
-  // pixels apart read as a rendering fault, not as ambient depth. onScreen() is the
-  // single source of truth and covers prominent drops too, so an ambient "10 Reciters"
-  // can never collide with a prominent one either.
-  function onScreen(){
-    var set={};
-    var nodes=container.querySelectorAll('.qr-drop');
-    for(var i=0;i<nodes.length;i++){
-      var lbl=nodes[i].getAttribute('data-label')||nodes[i].textContent;
-      set[lbl]=true;
-    }
-    return set;
-  }
-  function pickUnusedFeature(){
-    var used=onScreen();
-    var free=[];
-    for(var i=0;i<FEATURES.length;i++){ if(!used[FEATURES[i]])free.push(FEATURES[i]); }
-    if(free.length===0)return null;
-    return free[Math.floor(Math.random()*free.length)];
-  }
-
-  function spawnAmbient(){
-    var el=document.createElement('span');
-    var side=Math.random()<0.5?'left':'right';
-    el.className='qr-drop qr-drop--'+side;
-    var feat=pickUnusedFeature();
-    if(feat===null)return;               // every label already on screen; skip this tick
-    el.textContent=feat;
-    el.setAttribute('data-label',feat);
-    var dur=rand(9,19);
-    var delay=rand(0,dur*0.9);
-    var dist=rand(88,110);
-    var opacity=rand(0.22,0.46);
-    el.style.cssText=[
-      flankPositionCSS(side),
-      '--fall-dist:'+dist+'vh',
-      'animation-duration:'+dur.toFixed(1)+'s',
-      'animation-delay:'+(-delay).toFixed(1)+'s',
-      'color:'+hex(opacity)
-    ].join(';');
-    container.appendChild(el);
-    ambientActive.push(el);
-    if(ambientActive.length>26){
-      var old=ambientActive.splice(0,8);
-      old.forEach(function(e){if(e.parentNode)e.parentNode.removeChild(e);});
-    }
-  }
-
-  // ---------- Prominent rotation: fair turns, capped concurrency ----------
-  var MAX_CONCURRENT_PROMINENT=3; // hard cap, within the requested 2-4 range
-  var prominentQueue=shuffle(PROMINENT);
-  var activeProminentCount=0;
-
-  function nextProminentFeature(){
-    if(prominentQueue.length===0)prominentQueue=shuffle(PROMINENT);
-    return prominentQueue.shift();
-  }
-
-  function trySpawnProminent(){
-    if(activeProminentCount>=MAX_CONCURRENT_PROMINENT)return;
-    // Take the next fair-rotation turn, but skip past any label currently falling
-    // as ambient rain. Bounded by the queue length so this can never spin.
-    var used=onScreen();
-    var feat=null;
-    for(var tries=0;tries<PROMINENT.length;tries++){
-      var candidate=nextProminentFeature();
-      if(!used[candidate]){ feat=candidate; break; }
-    }
-    if(feat===null)return;
-    var side=Math.random()<0.5?'left':'right';
-    var el=document.createElement('span');
-    el.className='qr-drop qr-drop--prominent qr-drop--'+side;
-    el.textContent=feat;
-    el.setAttribute('data-label',feat);
-    var dur=rand(10,16);
-    var dist=rand(88,110);
-    el.style.cssText=[
-      flankPositionCSS(side),
-      '--fall-dist:'+dist+'vh',
-      'animation-duration:'+dur.toFixed(1)+'s',
-      'animation-delay:0s',
-      'animation-iteration-count:1'
-    ].join(';');
-    container.appendChild(el);
-    activeProminentCount++;
-    var done=false;
-    function cleanup(){
-      if(done)return; done=true;
-      activeProminentCount=Math.max(0,activeProminentCount-1);
-      if(el.parentNode)el.parentNode.removeChild(el);
-    }
-    el.addEventListener('animationend',cleanup,{once:true});
-    setTimeout(cleanup,(dur+2)*1000); // safety net if animationend never fires
-  }
-
-  // seed ambient rain lightly so the hero isn't bare on load, but stays calm
-  for(var i=0;i<7;i++)spawnAmbient();
-  setInterval(spawnAmbient,980);
-
-  // stagger prominent turns: attempted periodically, gated by the concurrency
-  // cap and the fair rotation queue above
-  setTimeout(trySpawnProminent,1000);
-  setTimeout(trySpawnProminent,2200);
-  setInterval(trySpawnProminent,2600);
-
-  window.addEventListener('resize',function(){flanks=computeFlanks();});
-})();</script>
 
 <script>
 /* ============ HOMEPAGE BEHAVIOUR ============ */
@@ -1738,7 +1257,7 @@ a{color:inherit;}
       var img  = sl.querySelector('img[data-mockfallback]');
       var mock = sl.querySelector('.q-mock');
       if (!img) return;
-      // Start with mock hidden — the img will either load or error
+      // Start with mock hidden, the img will either load or error
       if (mock) mock.style.display = 'none';
       function imgLoaded() { img.style.display = ''; if (mock) mock.style.display = 'none'; }
       function imgFailed() { img.style.display = 'none'; if (mock) mock.style.display = ''; }
@@ -1836,17 +1355,6 @@ a{color:inherit;}
         }, 0);
       });
     });
-  })();
-  /* ---------- 6. Door fade-in (independent of .reveal observer) ---------- */
-  (function () {
-    var door = document.getElementById('door');
-    if (!door) return;
-    var io2 = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { door.classList.add('q-door-visible'); io2.disconnect(); }
-      });
-    }, { threshold: 0.08 });
-    io2.observe(door);
   })();
 
 })();
