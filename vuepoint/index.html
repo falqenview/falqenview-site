@@ -139,11 +139,6 @@ window.addEventListener('error', function(e) {
   .score-copy h3 { font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 14px; line-height: 1.15; }
   .score-copy p { color: var(--text-dim); font-size: 0.95rem; line-height: 1.7; font-weight: 300; }
 
-  /* COMING NEXT tier teaser cards */
-  .vp-feat-tier { font-family: var(--font-mono); font-size: 0.58rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 8px; border-radius: 100px; background: rgba(96,165,250,0.15); color: #93c5fd; margin-left: 8px; }
-  .vp-feat-tier.plat { background: rgba(245,158,11,0.15); color: #fbbf24; }
-  .vp-feat.tier-card { border-color: rgba(96,165,250,0.2); }
-  .vp-feat.tier-card.plat { border-color: rgba(245,158,11,0.2); }
 
   @media (max-width: 860px) {
     .vp-feat-grid, .vp-how, .score-demo { grid-template-columns: 1fr; }
@@ -271,16 +266,6 @@ window.addEventListener('error', function(e) {
         <h3>Ticker auto-fill &amp; CAGR</h3>
         <p>Type a ticker and the name, sector, and live price fill in automatically. Every position shows its annualized growth rate at a glance.</p>
       </div>
-      <div class="vp-feat tier-card reveal">
-        <div class="vp-feat-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></svg></div>
-        <h3>What-If Rebalance &amp; Tax-Loss Harvesting <span class="vp-feat-tier">Updraft</span></h3>
-        <p>Model the trade before you make it, and scan for losses worth harvesting before December 31 — Updraft adds the forward-looking tools the base tier doesn't need yet.</p>
-      </div>
-      <div class="vp-feat tier-card plat reveal">
-        <div class="vp-feat-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div>
-        <h3>Mobile Dashboard <span class="vp-feat-tier plat">Apex</span></h3>
-        <p>Your entire portfolio as a real Mobile Dashboard (WebApp) — fast, clean, opinionated. Live values, alerts, breakdowns. Pull it up at the dinner table.</p>
-      </div>
     </div>
 
     <!-- HEALTH SCORE DEMO -->
@@ -377,7 +362,7 @@ window.addEventListener('error', function(e) {
     <p class="reveal">One-time purchase. Runs in your Drive. Yours to own, completely.</p>
     <div class="reveal" style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
       <a href="https://falqenview.gumroad.com/l/vuepoint" class="btn-primary" target="_blank" rel="noopener noreferrer">Download FalqenView VuePoint</a>
-      <a href="/products/" class="vp-cta-ghost">See all FalqenView tools →</a>
+      <a href="/#lineup" class="vp-cta-ghost">See all FalqenView tools →</a>
     </div>
   </div>
 </section>
