@@ -524,10 +524,6 @@ footer {
   .section-pad { padding: 72px 0; }
 }
 
-.apex-word {
-  color:#e6c068; font-weight:700;
-}
-
 @media (max-width: 480px) {
   .section-pad { padding: 56px 0; }
   footer { padding: 36px 18px; }
